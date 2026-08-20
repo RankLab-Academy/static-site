@@ -1,0 +1,304 @@
+{
+  "id": "quiz-meta-x-09",
+  "book": "meta-x/book-09-bcia-engineering",
+  "passMark": 80,
+  "attemptsAllowed": 3,
+  "cooldownHours": 6,
+  "timeLimitMinutes": 15,
+  "i18n": {
+    "en": {
+      "title": "BCIA Engineering — assessment",
+      "intro": "Ten questions on the field's definition, its interfaces, its languages, verification, and the ethical boundaries that govern it. Score 80% or more to unlock The Ethics of Cognitive Power."
+    },
+    "ar": {
+      "title": "هِنْدَسَةُ BCIA — التَّقْيِيم",
+      "intro": "عَشْرُ مَسَائِلَ فِي تَعْرِيفِ الحَقْلِ وَوَاجِهَاتِهِ وَلُغَاتِهِ وَالتَّحَقُّقِ وَالحُدُودِ الأَخْلَاقِيَّةِ الَّتِي تَحْكُمُه. أَحْرِزْ ٨٠٪ أَوْ أَكْثَرَ لِتَفْتَحَ كِتَابَ أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة."
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "How does the book characterise BCIA?",
+          "options": [
+            "An ornate slogan for joining biology and computing",
+            "An epistemic field with its own concepts, languages, governing principles and engineering architecture",
+            "A branch of medicine concerned with implanted devices",
+            "A programming technique for modelling cells"
+          ],
+          "explanation": "The book opens by refusing the slogan reading. BCIA qualifies as a field precisely because it has concepts, languages, governing principles and an engineering architecture — the same four things any discipline needs."
+        },
+        "ar": {
+          "prompt": "كَيْفَ يُعَرِّفُ الكِتَابُ حَقْلَ BCIA؟",
+          "options": [
+            "شِعَارٌ مُزَخْرَفٌ لِجَمْعِ الأَحْيَاءِ بِالحَاسُوب",
+            "حَقْلٌ مَعْرِفِيٌّ لَهُ مَفَاهِيمُهُ وَلُغَاتُهُ وَمَبَادِئُهُ الحَاكِمَةُ وَهَنْدَسَتُه",
+            "فَرْعٌ مِنَ الطِّبِّ يُعْنَى بِالأَجْهِزَةِ المَزْرُوعَة",
+            "أُسْلُوبٌ بَرْمَجِيٌّ لِنَمْذَجَةِ الخَلَايَا"
+          ],
+          "explanation": "يَفْتَتِحُ الكِتَابُ بِرَفْضِ القِرَاءَةِ الشِّعَارِيَّة. يَصِيرُ BCIA حَقْلًا لِأَنَّ لَهُ مَفَاهِيمَ وَلُغَاتٍ وَمَبَادِئَ حَاكِمَةً وَهَنْدَسَة."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "What position does this book hold within the Meta-X series?",
+          "options": [
+            "An optional appendix for specialists",
+            "The opening volume that introduces the series",
+            "The summit of the level, gathering the threads every previous book prepared",
+            "A parallel volume that can be read in any order"
+          ],
+          "explanation": "The book is the summit of Meta-X. Its argument depends on the computer, programming, mathematics, systems, intelligence, data, the language of the cell and biological networks having been established first."
+        },
+        "ar": {
+          "prompt": "مَا مَوْقِعُ هَذَا الكِتَابِ فِي سِلْسِلَةِ Meta-X؟",
+          "options": [
+            "مُلْحَقٌ اخْتِيَارِيٌّ لِلمُتَخَصِّصِين",
+            "الكِتَابُ الِافْتِتَاحِيُّ لِلسِّلْسِلَة",
+            "قِمَّةُ المُسْتَوَى، يَجْمَعُ خُيُوطَ مَا هَيَّأَتْهُ الكُتُبُ السَّابِقَة",
+            "مُجَلَّدٌ مُوَازٍ يُقْرَأُ بِأَيِّ تَرْتِيب"
+          ],
+          "explanation": "الكِتَابُ قِمَّةُ Meta-X، وَحُجَّتُهُ تَقُومُ عَلَى مَا سَبَقَ تَأْسِيسُهُ فِي الكُتُبِ قَبْلَه."
+        }
+      },
+      "answer": 2,
+      "points": 1
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "The book insists that BCIA is a field of service, not a field of control. Where does it place that reminder?",
+          "options": [
+            "In the introduction only",
+            "In every chapter",
+            "In the concluding station",
+            "In a separate ethical appendix"
+          ],
+          "explanation": "The commitment states the reminder is reiterated in every chapter. Placing it once would make it a preface; repeating it makes it a constraint on each chapter's content."
+        },
+        "ar": {
+          "prompt": "يُؤَكِّدُ الكِتَابُ أَنَّ BCIA حَقْلُ خِدْمَةٍ لَا حَقْلُ سَيْطَرَة. أَيْنَ يُكَرِّرُ هَذَا التَّذْكِير؟",
+          "options": [
+            "فِي المُقَدِّمَةِ وَحْدَهَا",
+            "فِي كُلِّ فَصْل",
+            "فِي المَحَطَّةِ الخَاتِمَة",
+            "فِي مُلْحَقٍ أَخْلَاقِيٍّ مُنْفَصِل"
+          ],
+          "explanation": "يُكَرِّرُ الكِتَابُ ذَلِكَ فِي كُلِّ فَصْل. التَّذْكِيرُ مَرَّةً وَاحِدَةً تَصْدِير، وَتَكْرَارُهُ قَيْدٌ عَلَى كُلِّ فَصْل."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "Station Two divides interfaces into which two kinds?",
+          "options": [
+            "Digital and analogue interfaces",
+            "Sensing interfaces and interfaces of influence and regulation",
+            "Internal and external interfaces",
+            "Research interfaces and industrial interfaces"
+          ],
+          "explanation": "Chapters Three and Four split the interface problem in two: detecting biological traces, then moving from observation to disciplined guidance. Reading and acting are different engineering problems with different risks."
+        },
+        "ar": {
+          "prompt": "إِلَى أَيِّ نَوْعَيْنِ تُقَسِّمُ المَحَطَّةُ الثَّانِيَةُ الوَاجِهَات؟",
+          "options": [
+            "وَاجِهَاتٌ رَقْمِيَّةٌ وَتَنَاظُرِيَّة",
+            "وَاجِهَاتُ اسْتِشْعَارٍ وَوَاجِهَاتُ تَأْثِيرٍ وَتَنْظِيم",
+            "وَاجِهَاتٌ دَاخِلِيَّةٌ وَخَارِجِيَّة",
+            "وَاجِهَاتٌ بَحْثِيَّةٌ وَصِنَاعِيَّة"
+          ],
+          "explanation": "الفَصْلَانِ الثَّالِثُ وَالرَّابِعُ يَفْصِلَانِ بَيْنَ رَصْدِ الأَثَرِ الحَيَوِيِّ وَالِانْتِقَالِ مِنَ المُرَاقَبَةِ إِلَى التَّوْجِيهِ المُنَظَّم. القِرَاءَةُ وَالتَّأْثِيرُ مَسْأَلَتَانِ هَنْدَسِيَّتَانِ مُخْتَلِفَتَا المَخَاطِر."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "i18n": {
+        "en": {
+          "prompt": "Which languages does the book name as the languages of BCIA?",
+          "options": [
+            "BSN",
+            "LPN",
+            "AMN",
+            "SQL",
+            "HTML"
+          ],
+          "explanation": "Chapter Five names BSN, LPN and AMN, and asks what syntax and semantics each requires. SQL and HTML belong to ordinary software practice, not to this field's vocabulary."
+        },
+        "ar": {
+          "prompt": "أَيُّ اللُّغَاتِ يُسَمِّيهَا الكِتَابُ لُغَاتٍ لِـ BCIA؟",
+          "options": [
+            "BSN",
+            "LPN",
+            "AMN",
+            "SQL",
+            "HTML"
+          ],
+          "explanation": "يُسَمِّي الفَصْلُ الخَامِسُ BSN وَLPN وَAMN، وَيَسْأَلُ عَنِ النَّحْوِ وَالدَّلَالَةِ الَّتِي تَقْتَضِيهَا كُلٌّ مِنْهَا."
+        }
+      },
+      "answer": [0, 1, 2],
+      "points": 1
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "How does Chapter Six frame memory and adaptation?",
+          "options": [
+            "How the system stores the largest possible volume of signals",
+            "How the system learns without losing its safeguards",
+            "How the system forgets data to protect privacy",
+            "How the system copies biological memory exactly"
+          ],
+          "explanation": "The chapter's question is not whether the system can learn but whether it can learn while its safeguards hold. Adaptation that dissolves its own constraints is the failure mode being guarded against."
+        },
+        "ar": {
+          "prompt": "كَيْفَ يَطْرَحُ الفَصْلُ السَّادِسُ مَسْأَلَةَ الذَّاكِرَةِ وَالتَّكَيُّف؟",
+          "options": [
+            "كَيْفَ يُخَزِّنُ النِّظَامُ أَكْبَرَ قَدْرٍ مِنَ الإِشَارَات",
+            "كَيْفَ يَتَعَلَّمُ النِّظَامُ دُونَ أَنْ يَفْقِدَ ضَمَانَاتِه",
+            "كَيْفَ يَنْسَى النِّظَامُ البَيَانَاتِ حِفْظًا لِلخُصُوصِيَّة",
+            "كَيْفَ يُحَاكِي النِّظَامُ الذَّاكِرَةَ الحَيَوِيَّةَ مُحَاكَاةً تَامَّة"
+          ],
+          "explanation": "السُّؤَالُ لَيْسَ هَلْ يَتَعَلَّمُ النِّظَام، بَلْ هَلْ يَتَعَلَّمُ وَضَمَانَاتُهُ قَائِمَة. التَّكَيُّفُ الَّذِي يُذِيبُ قُيُودَهُ هُوَ العَطَبُ المُحْتَرَسُ مِنْه."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "What ordering does Chapter Eight impose between verification and application?",
+          "options": [
+            "Benefit is claimed first, then soundness is proved in the field",
+            "Proof of soundness comes before any claim of benefit",
+            "Verification and application proceed in parallel",
+            "Verification is required only for medical uses"
+          ],
+          "explanation": "The chapter is titled proof of soundness before claims of benefit. The ordering is the ethical content: a system that might help is not yet a system shown to be safe."
+        },
+        "ar": {
+          "prompt": "أَيَّ تَرْتِيبٍ يَفْرِضُهُ الفَصْلُ الثَّامِنُ بَيْنَ التَّحَقُّقِ وَالتَّطْبِيق؟",
+          "options": [
+            "تُدَّعَى المَنْفَعَةُ أَوَّلًا ثُمَّ تُثْبَتُ السَّلَامَةُ مِيدَانِيًّا",
+            "إِثْبَاتُ السَّلَامَةِ قَبْلَ ادِّعَاءِ المَنْفَعَة",
+            "يَسِيرُ التَّحَقُّقُ وَالتَّطْبِيقُ مَعًا",
+            "التَّحَقُّقُ لَازِمٌ لِلِاسْتِخْدَامِ الطِّبِّيِّ وَحْدَه"
+          ],
+          "explanation": "عُنْوَانُ الفَصْلِ إِثْبَاتُ السَّلَامَةِ قَبْلَ ادِّعَاءِ المَنْفَعَة. وَالتَّرْتِيبُ نَفْسُهُ هُوَ المَضْمُونُ الأَخْلَاقِيّ."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "i18n": {
+        "en": {
+          "prompt": "Which commitments does the book's ethical covenant state?",
+          "options": [
+            "It shall not be used to build neural interfaces for military aims or enslavement",
+            "It refuses to present the field as a substitute for life or for the human",
+            "It preserves enlightened consent and the sanctity of the human body",
+            "It restricts the field to state-licensed laboratories",
+            "It forbids publishing the field's findings"
+          ],
+          "explanation": "The covenant lists the refusal of military and enslaving uses, the refusal of substitution for life or the human, and the preservation of consent and bodily sanctity. Licensing restrictions and publication bans are not among them — the book governs use, not access to knowledge."
+        },
+        "ar": {
+          "prompt": "أَيَّ التَزَامَاتٍ يَنُصُّ عَلَيْهَا العَهْدُ الأَخْلَاقِيُّ لِلكِتَاب؟",
+          "options": [
+            "أَلَّا يُسْتَخْدَمَ لِبِنَاءِ وَاجِهَاتٍ عَصَبِيَّةٍ لِأَغْرَاضٍ عَسْكَرِيَّةٍ أَوْ لِلِاسْتِعْبَاد",
+            "أَلَّا يُقَدَّمَ الحَقْلُ بَدِيلًا عَنِ الحَيَاةِ أَوْ عَنِ الإِنْسَان",
+            "حِفْظُ الرِّضَا المُسْتَنِيرِ وَحُرْمَةِ الجَسَدِ الإِنْسَانِيّ",
+            "حَصْرُ الحَقْلِ فِي مُخْتَبَرَاتٍ مُرَخَّصَةٍ مِنَ الدَّوْلَة",
+            "مَنْعُ نَشْرِ نَتَائِجِ الحَقْل"
+          ],
+          "explanation": "يَنُصُّ العَهْدُ عَلَى رَفْضِ الِاسْتِخْدَامِ العَسْكَرِيِّ وَالِاسْتِعْبَادِيّ، وَرَفْضِ الِاسْتِبْدَالِ بِالحَيَاةِ أَوِ الإِنْسَان، وَحِفْظِ الرِّضَا وَحُرْمَةِ الجَسَد. أَمَّا التَّرْخِيصُ وَمَنْعُ النَّشْرِ فَلَيْسَا مِنْه."
+        }
+      },
+      "answer": [0, 1, 2],
+      "points": 1
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "How does Chapter Twelve describe the bridge to the post-silicon?",
+          "options": [
+            "The demolition of the computer",
+            "The expansion of the computer's horizon",
+            "The replacement of computation by biology",
+            "The abandonment of digital systems"
+          ],
+          "explanation": "The chapter is explicit: not the demolition of the computer but the expansion of its horizon. The post-silicon claim is additive, and reading it as replacement misstates the whole series."
+        },
+        "ar": {
+          "prompt": "كَيْفَ يَصِفُ الفَصْلُ الثَّانِي عَشَرَ الجَسْرَ إِلَى مَا بَعْدَ السِّيلِيكُون؟",
+          "options": [
+            "هَدْمُ الحَاسُوب",
+            "تَوْسِيعُ أُفُقِ الحَاسُوب",
+            "إِحْلَالُ الأَحْيَاءِ مَحَلَّ الحِسَاب",
+            "التَّخَلِّي عَنِ الأَنْظِمَةِ الرَّقْمِيَّة"
+          ],
+          "explanation": "نَصُّ الفَصْلِ صَرِيح: لَيْسَ هَدْمَ الحَاسُوبِ بَلْ تَوْسِيعَ أُفُقِه. وَقِرَاءَتُهُ إِحْلَالًا تُخِلُّ بِالسِّلْسِلَةِ كُلِّهَا."
+        }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "i18n": {
+        "en": {
+          "prompt": "Every chapter follows a fixed internal pattern. Which element does it end with?",
+          "options": [
+            "A summary of the principal definitions",
+            "A set of practice exercises",
+            "An example from the Arab heritage, naming a scholar who contributed to the subject",
+            "A list of further reading"
+          ],
+          "explanation": "The pattern runs from the chapter introduction through the theoretical foundation, core concepts, the link to the computer and the link to BCIA, closing with an example from the Arab heritage — placing the new field in a continuing tradition rather than treating it as rootless."
+        },
+        "ar": {
+          "prompt": "لِكُلِّ فَصْلٍ نَمَطٌ دَاخِلِيٌّ ثَابِت. بِأَيِّ عُنْصُرٍ يَخْتِم؟",
+          "options": [
+            "خُلَاصَةُ التَّعْرِيفَاتِ الرَّئِيسَة",
+            "مَجْمُوعَةُ تَمَارِين",
+            "مِثَالٌ مِنَ التُّرَاثِ العَرَبِيّ، بِذِكْرِ عَالِمٍ أَسْهَمَ فِي المَوْضُوع",
+            "قَائِمَةُ قِرَاءَاتٍ إِضَافِيَّة"
+          ],
+          "explanation": "يَمْضِي النَّمَطُ مِنَ المُقَدِّمَةِ إِلَى الأَسَاسِ النَّظَرِيِّ وَالمَفَاهِيمِ وَالصِّلَةِ بِالحَاسُوبِ وَالصِّلَةِ بِـ BCIA، وَيَخْتِمُ بِمِثَالٍ مِنَ التُّرَاثِ العَرَبِيّ، فَيَضَعُ الحَقْلَ الجَدِيدَ فِي تَقْلِيدٍ مُتَّصِل."
+        }
+      },
+      "answer": 2,
+      "points": 1
+    }
+  ]
+}

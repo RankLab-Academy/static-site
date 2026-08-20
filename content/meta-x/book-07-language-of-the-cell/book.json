@@ -1,0 +1,76 @@
+{
+  "id": "book-07-language-of-the-cell",
+  "series": "meta-x",
+  "order": 7,
+  "number": 7,
+  "code": "MX-7",
+  "slug": "language-of-the-cell",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#7c2d12",
+      "#fb923c"
+    ],
+    "icon": "solar:test-tube-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "paid",
+    "price": 12,
+    "compareAt": 19,
+    "reason": "One-time purchase, paid in crypto through Binance Pay."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "The Language of the Cell",
+      "subtitle": "An introduction to molecular biology",
+      "description": "If the computer reads code, the cell reads life. How information is stored in the gene, how it is read, how it is translated, and how it becomes structure, function and moving life in a growing body.",
+      "keywords": [
+        "molecular biology",
+        "DNA",
+        "transcription",
+        "translation",
+        "gene expression"
+      ]
+    },
+    "ar": {
+      "title": "لُغَةُ الخَلِيَّة",
+      "subtitle": "مُقَدِّمَةٌ فِي البِيُولُوجْيَا الجُزَيْئِيَّة",
+      "description": "إِذَا كَانَ الحَاسُوبُ يَقْرَأُ الرَّمْزَ، فَإِنَّ الخَلِيَّةَ تَقْرَأُ الحَيَاة. كَيْفَ تُخَزَّنُ المَعْلُومَةُ فِي الجِين، وَكَيْفَ تُقْرَأُ وَتُتَرْجَم.",
+      "keywords": [
+        "البيولوجيا الجزيئية",
+        "الجين",
+        "النسخ",
+        "الترجمة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ]
+}

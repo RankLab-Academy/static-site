@@ -1,0 +1,149 @@
+<!doctype html>
+<!--
+  read.html — the reading surface.
+
+  Like index.html this is a shell: the chapter text, the table of contents and
+  the in-chapter outline are all built by js/app/reader.js from the markdown
+  addressed by the query string:
+
+      read.html?book=<series>/<book>&ch=<chapterId>&lang=<locale>#anchor
+
+  The `data-*` hooks below are the contract with reader.js; the class names are
+  the contract with css/reader.css.
+-->
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reading…</title>
+  <meta name="theme-color" content="#6328FF">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/library.css">
+  <link rel="stylesheet" href="css/reader.css">
+
+  <!-- Same pre-paint theme guard as the landing page; see index.html. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('w5d.theme') || 'auto';
+        if (t === 'auto') {
+          t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+        document.documentElement.classList.add('theme-' + t);
+        if (t === 'dark' || t === 'night') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav.skipToContent">Skip to content</a>
+
+  <!-- Scroll position through the chapter. Fixed, 3px, never interactive. -->
+  <div class="read-progress" aria-hidden="true">
+    <div class="read-progress__fill" data-progress-fill></div>
+  </div>
+
+  <header class="site-header">
+    <div class="shell site-header__in">
+      <button class="hbtn hbtn--icon" type="button" data-act="toc"
+               data-i18n-attr="title:read.contents,aria-label:read.contents">
+        <iconify-icon icon="lucide:list"></iconify-icon>
+      </button>
+
+      <a class="brand" href="index.html">
+        <span class="brand__mark" data-site-logo>W5</span>
+        <span class="brand__name" data-site-name>Library</span>
+      </a>
+
+      <nav class="header-nav">
+        <button class="hbtn hbtn--icon" type="button" data-act="bookmark" aria-pressed="false"
+                data-i18n-attr="title:read.bookmark,aria-label:read.bookmark">
+          <iconify-icon icon="lucide:bookmark"></iconify-icon>
+        </button>
+        <button class="hbtn hbtn--icon" type="button" data-act="notes"
+                data-i18n-attr="title:read.notes,aria-label:read.notes">
+          <iconify-icon icon="lucide:notebook-pen"></iconify-icon>
+        </button>
+        <button class="hbtn hbtn--icon" type="button" data-act="share"
+                data-i18n-attr="title:read.copyLink,aria-label:read.copyLink">
+          <iconify-icon icon="lucide:share-2"></iconify-icon>
+        </button>
+        <button class="hbtn hbtn--icon" type="button" data-act="settings"
+                data-i18n-attr="title:set.title,aria-label:set.title">
+          <iconify-icon icon="lucide:settings-2"></iconify-icon>
+        </button>
+        <button class="hbtn" type="button" data-act="lang" title="Language">
+          <iconify-icon icon="lucide:languages"></iconify-icon>
+          <span data-lang-label>EN</span>
+        </button>
+        <button class="hbtn hbtn--icon" type="button" data-act="theme" title="Theme">
+          <iconify-icon icon="lucide:sun"></iconify-icon>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!--
+    `has-toc` is present from the start so the three-column grid is correct on
+    first paint. `has-rail` is added by reader.js only when the chapter has
+    enough headings to be worth an outline.
+  -->
+  <div class="reader has-toc" data-measure="normal">
+
+    <!-- Chapter list for the whole book. A drawer below 1100px. -->
+    <aside class="toc" data-toc>
+      <div class="toc__head">
+        <span class="toc__title" data-i18n="read.contents">Contents</span>
+        <button class="hbtn hbtn--icon" type="button" data-act="toc"
+                data-i18n-attr="aria-label:nav.close">
+          <iconify-icon icon="lucide:x"></iconify-icon>
+        </button>
+      </div>
+      <div class="toc__book" data-toc-book></div>
+      <ol class="toc__list" data-toc-list></ol>
+    </aside>
+
+    <main class="reader__main" id="main" data-reader-main>
+      <div data-boot-error></div>
+    </main>
+
+    <!-- In-chapter outline (h2–h3) plus the sidebar ad zone. -->
+    <aside class="rail" data-rail hidden>
+      <div class="rail__section">
+        <h2 class="rail__title" data-i18n="read.inThisChapter">In this chapter</h2>
+        <ul class="rail__toc" data-rail-toc></ul>
+      </div>
+      <div class="rail__section">
+        <div data-ad-slot="sidebar"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Catches the dismiss tap when the TOC is an overlay. -->
+  <div class="toc-scrim" data-toc-scrim></div>
+
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+
+  <script src="js/core/markdown.js"></script>
+  <script src="js/core/db.js"></script>
+  <script src="js/core/i18n.js"></script>
+  <script src="js/core/content.js"></script>
+  <script src="js/core/router.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/core/qr.js"></script>
+
+  <script src="js/features/access.js"></script>
+  <script src="js/features/affiliate.js"></script>
+  <script src="js/features/quiz.js"></script>
+  <script src="js/features/payment-binance.js"></script>
+  <script src="js/features/ads.js"></script>
+
+  <script src="js/app/boot.js"></script>
+  <script src="js/app/reader.js"></script>
+</body>
+</html>

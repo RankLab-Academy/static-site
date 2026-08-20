@@ -1,0 +1,103 @@
+{
+  "id": "book-01-living-cognitive-architecture",
+  "series": "bcia",
+  "order": 1,
+  "number": 1,
+  "code": "BCIA-1",
+  "slug": "living-cognitive-architecture",
+  "status": "available",
+  "cover": { "gradient": ["#6328FF", "#00C4FD"], "icon": "solar:dna-bold-duotone", "pattern": "cells" },
+
+  "access": {
+    "gate": "free",
+    "reason": "The root volume is open to everyone — the whole argument depends on it being read."
+  },
+
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": 168
+  },
+
+  "i18n": {
+    "en": {
+      "title": "Living Cognitive Information Architecture",
+      "subtitle": "The Arabic origin of post-transistor science",
+      "description": "The founding treatise. It shows that the transistor has reached a methodological — not merely an engineering — ceiling; nominates the living cell as its successor and the brain as successor to the network; names and defines the resulting field; lays down its seven layers and three formal notations (BSN, LPN, AMN); argues why Arabic is its carrying language; and declares itself the root of eight downstream series.",
+      "keywords": ["post-transistor computing", "living substrate", "cognitive architecture", "BSN", "LPN", "AMN", "Arabic scientific language"]
+    },
+    "ar": {
+      "title": "عِمَارَةُ المَعْلُومَاتِ الحَيَّةِ المُدْرِكَة",
+      "subtitle": "الأَصْلُ العَرَبِيُّ لِعِلْمِ ما بَعْدَ التِّرَانْزِسْتُور",
+      "description": "الكِتَابُ التَّأْسِيسِيّ. يُبَرْهِنُ أَنَّ التِّرَانْزِسْتُورَ بَلَغَ سَقْفًا مَنْهَجِيًّا لَا هَنْدَسِيًّا فَقَط، وَيُرَشِّحُ الخَلِيَّةَ الحَيَّةَ خَلِيفَةً لَه، وَالدِّمَاغَ خَلِيفَةً لِلشَّبَكَة، ثُمَّ يُسَمِّي الحَقْلَ وَيُعَرِّفُه، وَيَبْنِي طَبَقَاتِهِ السَّبْعَ وَلُغَاتِهِ الثَّلَاث، وَيُبَرْهِنُ لِمَ العَرَبِيَّةُ لِسَانُه.",
+      "keywords": ["ما بعد الترانزستور", "الركيزة الحية", "العمارة المدركة", "لسان الإشارة الحية", "البروتوكولات الحية"]
+    }
+  },
+
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": { "title": "Front matter", "summary": "Cover, contents and the introduction that states why this science, and why in Arabic." },
+        "ar": { "title": "الافْتِتَاحِيَّة", "summary": "الغِلَاف، وَالفَهْرَس، وَالمُقَدِّمَةُ الَّتِي تُبَيِّنُ لِمَ هَذَا العِلْمُ وَلِمَ بِالعَرَبِيَّة." }
+      }
+    },
+    {
+      "id": "part-1",
+      "kind": "part",
+      "number": 1,
+      "i18n": {
+        "en": { "title": "Part One · The Foundational Volume", "summary": "Chapters 1–4. Current computing has reached its ceiling; the living cell is the natural heir of the transistor; the brain the heir of the network; and the field that follows gets its name." },
+        "ar": { "title": "البَابُ الأَوَّل · البَابُ التَّأْسِيسِيّ", "summary": "الفُصُولُ ١–٤. سَقْفُ التِّرَانْزِسْتُور، وَالخَلِيَّةُ الوَارِثَة، وَالدِّمَاغُ خَلِيفَةُ الشَّبَكَة، وَتَعْرِيفُ الحَقْل." }
+      }
+    },
+    {
+      "id": "part-2",
+      "kind": "part",
+      "number": 2,
+      "i18n": {
+        "en": { "title": "Part Two · The Scientific Volume", "summary": "Chapters 5–8. The seven layers of the field, and its three formal notations: BSN for living signals, LPN for living protocols, AMN for architecture maps." },
+        "ar": { "title": "البَابُ الثَّانِي · البَابُ العِلْمِيّ", "summary": "الفُصُولُ ٥–٨. الطَّبَقَاتُ السَّبْع، وَاللُّغَاتُ الثَّلَاث: BSN وَLPN وَAMN." }
+      }
+    },
+    {
+      "id": "part-3",
+      "kind": "part",
+      "number": 3,
+      "i18n": {
+        "en": { "title": "Part Three · The Civilisational Volume", "summary": "Chapters 9–12. Why Arabic carries this science, what is lost in translation, what happens to a world that thinks in Arabic, and why this book is the root of eight series." },
+        "ar": { "title": "البَابُ الثَّالِث · البَابُ الحَضَارِيّ", "summary": "الفُصُولُ ٩–١٢. لِمَ العَرَبِيَّة، وَمَا لَا يُتَرْجَم، وَعَالَمٌ يُدْرِكُ بِالعَرَبِيَّة، وَجِذْرُ السَّلَاسِلِ الثَّمَان." }
+      }
+    },
+    {
+      "id": "back",
+      "kind": "back-matter",
+      "i18n": {
+        "en": { "title": "Back matter", "summary": "The author's testament to the generation that carries the trust." },
+        "ar": { "title": "الخِتَام", "summary": "وَصِيَّةُ المُؤَلِّفِ إِلَى الجِيلِ الَّذِي يَحْمِلُ الأَمَانَة." }
+      }
+    }
+  ],
+
+  "chapters": [
+    { "file": "00-cover.md" },
+    { "file": "01-contents.md" },
+    { "file": "02-introduction.md" },
+    { "file": "03-chapter-01.md" },
+    { "file": "04-chapter-02.md" },
+    { "file": "05-chapter-03.md" },
+    { "file": "06-chapter-04.md" },
+    { "file": "07-chapter-05.md" },
+    { "file": "08-chapter-06.md" },
+    { "file": "09-chapter-07.md" },
+    { "file": "10-chapter-08.md" },
+    { "file": "11-chapter-09.md" },
+    { "file": "12-chapter-10.md" },
+    { "file": "13-chapter-11.md" },
+    { "file": "14-chapter-12.md" },
+    { "file": "15-conclusion.md" }
+  ]
+}

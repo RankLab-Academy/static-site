@@ -1,0 +1,114 @@
+{
+  "id": "quiz-meta-x-04",
+  "book": "meta-x/book-04-systems-engineering",
+  "passMark": 70,
+  "attemptsAllowed": 3,
+  "cooldownHours": 6,
+  "timeLimitMinutes": 15,
+  "i18n": {
+    "en": { "title": "Systems Engineering — assessment", "intro": "Ten questions on boundaries, composition, feedback and resilience. Score 70% or more to unlock Artificial Intelligence." },
+    "ar": { "title": "هِنْدَسَةُ الأَنْظِمَة — التَّقْيِيم", "intro": "عَشْرُ مَسَائِلَ فِي الحُدُودِ وَالتَّرْكِيبِ وَالتَّغْذِيَةِ الرَّاجِعَةِ وَالمُرُونَة. أَحْرِزْ ٧٠٪ أَوْ أَكْثَرَ لِتَفْتَحَ كِتَابَ الذَّكَاءِ الِاصْطِنَاعِيّ." }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "What distinguishes a system from a mere collection of parts?", "options": ["It has more parts", "Its parts are relations that produce behaviour the parts alone do not have", "It is made of hardware", "It runs software"], "explanation": "A system is defined by relations and the behaviour that emerges from them — not by the count or material of its parts." },
+        "ar": { "prompt": "مَا الَّذِي يُمَيِّزُ النِّظَامَ عَنْ مُجَرَّدِ مَجْمُوعَةِ أَجْزَاء؟", "options": ["أَنَّ أَجْزَاءَهُ أَكْثَر", "أَنَّ أَجْزَاءَهُ عَلَاقَاتٌ تُنْتِجُ سُلُوكًا لَا تَمْلِكُهُ الأَجْزَاءُ مُنْفَرِدَة", "أَنَّهُ مَادَّة", "أَنَّهُ يُشَغِّلُ بَرْنَامَجًا"], "explanation": "النِّظَامُ يُعَرَّفُ بِالعَلَاقَاتِ وَبِالسُّلُوكِ الظَّاهِرِ عَنْهَا، لَا بِعَدَدِ أَجْزَائِهِ." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "An interface, in systems terms, primarily defines…", "options": ["The programming language used", "Where one thing ends and another begins", "The colour scheme", "The cost of the system"], "explanation": "Interfaces are boundary declarations: they say where a component ends and what it promises across that edge." },
+        "ar": { "prompt": "الوَاجِهَةُ — بِلُغَةِ الأَنْظِمَة — تُحَدِّدُ أَسَاسًا…", "options": ["لُغَةَ البَرْمَجَةِ المُسْتَعْمَلَة", "أَيْنَ يَنْتَهِي الشَّيْءُ وَأَيْنَ يَبْدَأُ غَيْرُه", "نَظَامَ الأَلْوَان", "كُلْفَةَ النِّظَام"], "explanation": "الوَاجِهَاتُ إِعْلَانُ حُدُود: تَقُولُ أَيْنَ يَنْتَهِي المُكَوِّنُ وَمَا يَضْمَنُهُ عَبْرَ حَدِّه." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "Negative feedback in a system tends to…", "options": ["Amplify deviation", "Stabilise the system toward a set point", "Destroy the system", "Have no measurable effect"], "explanation": "Negative feedback subtracts from deviation, pulling the system back toward its reference — the basis of control." },
+        "ar": { "prompt": "التَّغْذِيَةُ الرَّاجِعَةُ السَّالِبَةُ فِي النِّظَامِ تَنْزِعُ إِلَى…", "options": ["تَضْخِيمِ الِانْحِرَاف", "تَثْبِيتِ النِّظَامِ نَحْوَ نُقْطَةِ اتِّزَان", "تَدْمِيرِ النِّظَام", "أَلَّا يَكُونَ لَهَا أَثَرٌ يُقَاس"], "explanation": "السَّالِبَةُ تَخْصِمُ مِنَ الِانْحِرَافِ فَتَرُدُّ النِّظَامَ إِلَى مَرْجِعِه، وَهَذَا أَصْلُ التَّحَكُّم." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "“Emergence” names…", "options": ["A bug in distributed systems", "Behaviour of the whole not present in any single part", "A type of database index", "A network protocol"], "explanation": "Emergence is whole-level behaviour that cannot be located in any individual part." },
+        "ar": { "prompt": "«الظُّهُور» يَعْنِي…", "options": ["عَطَبًا فِي الأَنْظِمَةِ المُوَزَّعَة", "سُلُوكًا لِلْكُلِّ لَا يُوجَدُ فِي أَيِّ جُزْءٍ مُفْرَد", "نَوْعًا مِنْ فَهَارِسِ البَيَانَات", "بُرُوتُوكُولَ شَبَكَة"], "explanation": "الظُّهُورُ سُلُوكٌ عَلَى مُسْتَوَى الكُلِّ لَا يُمْكِنُ تَعْيِينُهُ فِي جُزْءٍ بِعَيْنِه." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "Observability, as a system property, is the ability to…", "options": ["Watch users", "Infer internal state from external outputs", "Store more logs", "Encrypt traffic"], "explanation": "Observability is inference of internal state from what the system emits — not merely log volume." },
+        "ar": { "prompt": "القَابِلِيَّةُ لِلْمُلَاحَظَةِ — كَخَاصِّيَّةِ نِظَام — هِيَ القُدْرَةُ عَلَى…", "options": ["مُرَاقَبَةِ المُسْتَخْدِمِين", "اسْتِنْبَاطِ الحَالِ الدَّاخِلِيِّ مِنَ المُخْرَجَاتِ الخَارِجِيَّة", "تَخْزِينِ سِجِلَّاتٍ أَكْثَر", "تَشْفِيرِ الحَرَكَة"], "explanation": "القَابِلِيَّةُ لِلْمُلَاحَظَةِ اسْتِنْبَاطُ الحَالِ الدَّاخِلِيِّ مِمَّا يُصْدِرُهُ النِّظَام، لَا كَثْرَةَ السِّجِلَّات." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "In a distributed system, a partition forces a trade-off primarily between…", "options": ["Colour and contrast", "Consistency and availability", "Compression and encryption", "Latency and font size"], "explanation": "Under partition you must sacrifice either consistency or availability — the CAP constraint." },
+        "ar": { "prompt": "فِي النِّظَامِ المُوَزَّع، الِانْقِسَامُ يَفْرِضُ مُوَازَنَةً أَسَاسًا بَيْنَ…", "options": ["اللَّوْنِ وَالتَّبَايُن", "الِاتِّسَاقِ وَالتَّوَافُر", "الضَّغْطِ وَالتَّشْفِير", "الكُمُونِ وَحَجْمِ الخَطّ"], "explanation": "عِنْدَ الِانْقِسَامِ لَا بُدَّ مِنَ التَّنَازُلِ عَنِ الِاتِّسَاقِ أَوِ التَّوَافُر، وَهَذَا قَيْدُ CAP." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "Resilience differs from robustness in that resilience emphasises…", "options": ["Never failing", "Recovering well after failure", "Higher throughput", "Lower cost"], "explanation": "Robustness resists failure; resilience is the art of surviving and recovering after the break." },
+        "ar": { "prompt": "المُرُونَةُ تُخَالِفُ المَتَانَةَ فِي أَنَّهَا تُشَدِّدُ عَلَى…", "options": ["أَلَّا يَفْشَلَ النِّظَامُ أَبَدًا", "حُسْنِ التَّعَافِي بَعْدَ الفَشَل", "زِيَادَةِ الإِنْتَاجِيَّة", "تَقْلِيلِ الكُلْفَة"], "explanation": "المَتَانَةُ تُقَاوِمُ الفَشَل، وَالمُرُونَةُ فَنُّ البَقَاءِ وَالتَّعَافِي بَعْدَ الِانْكِسَار." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "Layering a system primarily buys you…", "options": ["Faster hardware", "Bounded change: a layer can be replaced behind a stable interface", "Fewer bugs by definition", "Automatic scaling"], "explanation": "Layers localise change: what is behind a stable interface may be replaced without disturbing the whole." },
+        "ar": { "prompt": "تَطْبِيقُ الطَّبَقَاتِ عَلَى النِّظَامِ يُكْسِبُكَ أَسَاسًا…", "options": ["عَتَادًا أَسْرَع", "تَحْدِيدَ التَّغْيِير: تُسْتَبْدَلُ الطَّبَقَةُ خَلْفَ وَاجِهَةٍ ثَابِتَة", "قِلَّةَ الأَعْطَابِ بِالتَّعْرِيف", "التَّوَسُّعَ التِّلْقَائِيّ"], "explanation": "الطَّبَقَاتُ تُحَصِّرُ التَّغْيِير: مَا خَلْفَ الوَاجِهَةِ الثَّابِتَةِ يُسْتَبْدَلُ دُونَ إِخْلَالٍ بِالكُلّ." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "The book's ethical covenant states that a system is…", "options": ["A master over the human being", "A servant to the human being, not a sovereign over him", "Neutral and beyond ethics", "Only an economic object"], "explanation": "Every chapter repeats it: the system serves the human being and never dominates him." },
+        "ar": { "prompt": "العَهْدُ الأَخْلَاقِيُّ لِلْكِتَابِ يَنُصُّ عَلَى أَنَّ النِّظَامَ…", "options": ["مُهَيْمِنٌ عَلَى الإِنْسَان", "خَادِمٌ لِلإِنْسَانِ لَا مُهَيْمِنٌ عَلَيْه", "مُحَايِدٌ خَارِجَ الأَخْلَاق", "شَيْءٌ اقْتِصَادِيٌّ فَقَط"], "explanation": "يُذَكِّرُ فِي كُلِّ فَصْل: النِّظَامُ خَادِمٌ لِلإِنْسَانِ لَا مُهَيْمِنٌ عَلَيْه." }
+      },
+      "answer": 1,
+      "points": 1
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "i18n": {
+        "en": { "prompt": "The final chapter bridges systems engineering toward…", "options": ["Web design", "Adaptive systems that begin to learn themselves", "Accounting", "Print typography"], "explanation": "Chapter twelve is the bridge to adaptive systems — when a system begins learning itself." },
+        "ar": { "prompt": "الفَصْلُ الأَخِيرُ يَجْسُرُ هِنْدَسَةَ الأَنْظِمَةِ نَحْوَ…", "options": ["تَصْمِيمِ الوِيب", "الأَنْظِمَةِ المُتَكَيِّفَةِ الَّتِي تَبْدَأُ بِتَعَلُّمِ نَفْسِهَا", "المُحَاسَبَة", "فَنِّ الطِّبَاعَة"], "explanation": "الفَصْلُ الثَّانِيَ عَشَرَ هُوَ الجِسْرُ إِلَى الأَنْظِمَةِ المُتَكَيِّفَة، حِينَ يَبْدَأُ النِّظَامُ بِتَعَلُّمِ نَفْسِه." }
+      },
+      "answer": 1,
+      "points": 1
+    }
+  ]
+}

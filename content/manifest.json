@@ -1,0 +1,2040 @@
+{
+  "version": "3.0.0",
+  "generated": "2026-08-19T18:48:35.167Z",
+  "defaultLocale": "en",
+  "locales": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "flag": "🇬🇧",
+      "enabled": true
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "dir": "rtl",
+      "flag": "🇸🇦",
+      "enabled": true
+    }
+  ],
+  "stats": {
+    "series": 3,
+    "books": 11,
+    "chapters": 29,
+    "words": 20221,
+    "minutes": 100
+  },
+  "series": [
+    {
+      "id": "bcia",
+      "order": 1,
+      "code": "BCIA",
+      "slug": "bcia",
+      "cover": {
+        "gradient": [
+          "#6328FF",
+          "#00C4FD"
+        ],
+        "icon": "solar:dna-bold-duotone",
+        "pattern": "cells"
+      },
+      "i18n": {
+        "en": {
+          "title": "Living Cognitive Information Architecture",
+          "subtitle": "The Arabic origin of post-transistor science",
+          "tagline": "A science founded not on metal, but on life.",
+          "description": "The root series. It argues that computing has reached a methodological ceiling, that the living cell is the natural heir of the transistor, and that the brain is the heir of the network — then names, defines and structures the field that follows."
+        },
+        "ar": {
+          "title": "عِمَارَةُ المَعْلُومَاتِ الحَيَّةِ المُدْرِكَة",
+          "subtitle": "الأَصْلُ العَرَبِيُّ لِعِلْمِ ما بَعْدَ التِّرَانْزِسْتُور",
+          "tagline": "عِلْمٌ جَدِيدٌ لا يَقُومُ عَلَى المَعْدِنِ، بَلْ عَلَى الحَيَاة.",
+          "description": "السِّلْسِلَةُ الجِذْر. تُبَرْهِنُ أَنَّ عِلْمَ الحَاسُوبِ بَلَغَ سَقْفًا مَنْهَجِيًّا، وأَنَّ الخَلِيَّةَ الحَيَّةَ هِيَ الوَارِثُ الطَّبِيعِيُّ لِلتِّرَانْزِسْتُور، وأَنَّ الدِّمَاغَ يَخْلُفُ الشَّبَكَة."
+        }
+      },
+      "books": [
+        {
+          "id": "book-01-living-cognitive-architecture",
+          "series": "bcia",
+          "order": 1,
+          "number": 1,
+          "code": "BCIA-1",
+          "slug": "living-cognitive-architecture",
+          "status": "available",
+          "cover": {
+            "gradient": [
+              "#6328FF",
+              "#00C4FD"
+            ],
+            "icon": "solar:dna-bold-duotone",
+            "pattern": "cells"
+          },
+          "access": {
+            "gate": "free",
+            "reason": "The root volume is open to everyone — the whole argument depends on it being read."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": 168
+          },
+          "i18n": {
+            "en": {
+              "title": "Living Cognitive Information Architecture",
+              "subtitle": "The Arabic origin of post-transistor science",
+              "description": "The founding treatise. It shows that the transistor has reached a methodological — not merely an engineering — ceiling; nominates the living cell as its successor and the brain as successor to the network; names and defines the resulting field; lays down its seven layers and three formal notations (BSN, LPN, AMN); argues why Arabic is its carrying language; and declares itself the root of eight downstream series.",
+              "keywords": [
+                "post-transistor computing",
+                "living substrate",
+                "cognitive architecture",
+                "BSN",
+                "LPN",
+                "AMN",
+                "Arabic scientific language"
+              ]
+            },
+            "ar": {
+              "title": "عِمَارَةُ المَعْلُومَاتِ الحَيَّةِ المُدْرِكَة",
+              "subtitle": "الأَصْلُ العَرَبِيُّ لِعِلْمِ ما بَعْدَ التِّرَانْزِسْتُور",
+              "description": "الكِتَابُ التَّأْسِيسِيّ. يُبَرْهِنُ أَنَّ التِّرَانْزِسْتُورَ بَلَغَ سَقْفًا مَنْهَجِيًّا لَا هَنْدَسِيًّا فَقَط، وَيُرَشِّحُ الخَلِيَّةَ الحَيَّةَ خَلِيفَةً لَه، وَالدِّمَاغَ خَلِيفَةً لِلشَّبَكَة، ثُمَّ يُسَمِّي الحَقْلَ وَيُعَرِّفُه، وَيَبْنِي طَبَقَاتِهِ السَّبْعَ وَلُغَاتِهِ الثَّلَاث، وَيُبَرْهِنُ لِمَ العَرَبِيَّةُ لِسَانُه.",
+              "keywords": [
+                "ما بعد الترانزستور",
+                "الركيزة الحية",
+                "العمارة المدركة",
+                "لسان الإشارة الحية",
+                "البروتوكولات الحية"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Cover, contents and the introduction that states why this science, and why in Arabic."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "الغِلَاف، وَالفَهْرَس، وَالمُقَدِّمَةُ الَّتِي تُبَيِّنُ لِمَ هَذَا العِلْمُ وَلِمَ بِالعَرَبِيَّة."
+                }
+              }
+            },
+            {
+              "id": "part-1",
+              "kind": "part",
+              "number": 1,
+              "i18n": {
+                "en": {
+                  "title": "Part One · The Foundational Volume",
+                  "summary": "Chapters 1–4. Current computing has reached its ceiling; the living cell is the natural heir of the transistor; the brain the heir of the network; and the field that follows gets its name."
+                },
+                "ar": {
+                  "title": "البَابُ الأَوَّل · البَابُ التَّأْسِيسِيّ",
+                  "summary": "الفُصُولُ ١–٤. سَقْفُ التِّرَانْزِسْتُور، وَالخَلِيَّةُ الوَارِثَة، وَالدِّمَاغُ خَلِيفَةُ الشَّبَكَة، وَتَعْرِيفُ الحَقْل."
+                }
+              }
+            },
+            {
+              "id": "part-2",
+              "kind": "part",
+              "number": 2,
+              "i18n": {
+                "en": {
+                  "title": "Part Two · The Scientific Volume",
+                  "summary": "Chapters 5–8. The seven layers of the field, and its three formal notations: BSN for living signals, LPN for living protocols, AMN for architecture maps."
+                },
+                "ar": {
+                  "title": "البَابُ الثَّانِي · البَابُ العِلْمِيّ",
+                  "summary": "الفُصُولُ ٥–٨. الطَّبَقَاتُ السَّبْع، وَاللُّغَاتُ الثَّلَاث: BSN وَLPN وَAMN."
+                }
+              }
+            },
+            {
+              "id": "part-3",
+              "kind": "part",
+              "number": 3,
+              "i18n": {
+                "en": {
+                  "title": "Part Three · The Civilisational Volume",
+                  "summary": "Chapters 9–12. Why Arabic carries this science, what is lost in translation, what happens to a world that thinks in Arabic, and why this book is the root of eight series."
+                },
+                "ar": {
+                  "title": "البَابُ الثَّالِث · البَابُ الحَضَارِيّ",
+                  "summary": "الفُصُولُ ٩–١٢. لِمَ العَرَبِيَّة، وَمَا لَا يُتَرْجَم، وَعَالَمٌ يُدْرِكُ بِالعَرَبِيَّة، وَجِذْرُ السَّلَاسِلِ الثَّمَان."
+                }
+              }
+            },
+            {
+              "id": "back",
+              "kind": "back-matter",
+              "i18n": {
+                "en": {
+                  "title": "Back matter",
+                  "summary": "The author's testament to the generation that carries the trust."
+                },
+                "ar": {
+                  "title": "الخِتَام",
+                  "summary": "وَصِيَّةُ المُؤَلِّفِ إِلَى الجِيلِ الَّذِي يَحْمِلُ الأَمَانَة."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-cover.md",
+              "id": "00-cover",
+              "i18n": {
+                "en": {
+                  "title": "Cover",
+                  "subtitle": "The Arabic origin of post-transistor science",
+                  "words": 333,
+                  "minutes": 2,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/00-cover.md"
+                },
+                "ar": {
+                  "title": "الغِلَاف",
+                  "subtitle": "الأَصْلُ العَرَبِيُّ لِعِلْمِ ما بَعْدَ التِّرَانْزِسْتُور",
+                  "words": 742,
+                  "minutes": 4,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/00-cover.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "cover",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 333,
+              "minutes": 2
+            },
+            {
+              "file": "01-contents.md",
+              "id": "01-contents",
+              "i18n": {
+                "en": {
+                  "title": "Table of Contents",
+                  "subtitle": "The complete map of the book",
+                  "words": 735,
+                  "minutes": 4,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/01-contents.md"
+                },
+                "ar": {
+                  "title": "الفَهْرَسُ الشَّامِل",
+                  "subtitle": "خَرِيطَةُ الكِتَابِ الكَامِلَة",
+                  "words": 1540,
+                  "minutes": 7,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/01-contents.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "contents",
+              "part": "front",
+              "order": 1,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 735,
+              "minutes": 4
+            },
+            {
+              "file": "02-introduction.md",
+              "id": "02-introduction",
+              "i18n": {
+                "en": {
+                  "title": "Introduction",
+                  "subtitle": "Why this science, and why in Arabic",
+                  "words": 1278,
+                  "minutes": 6,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/02-introduction.md"
+                },
+                "ar": {
+                  "title": "المُقَدِّمَة",
+                  "subtitle": "لِمَ هَذَا العِلْمُ ولِمَ بِالعَرَبِيَّة",
+                  "words": 2961,
+                  "minutes": 14,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/02-introduction.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "introduction",
+              "part": "front",
+              "order": 2,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1278,
+              "minutes": 6
+            },
+            {
+              "file": "03-chapter-01.md",
+              "id": "03-chapter-01",
+              "i18n": {
+                "en": {
+                  "title": "The Ceiling of the Transistor",
+                  "subtitle": "Why silicon is not enough",
+                  "words": 1010,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/03-chapter-01.md"
+                },
+                "ar": {
+                  "title": "سَقْفُ التِّرَانْزِسْتُور",
+                  "subtitle": "لِمَ لَا تَكْفِي السِّيلِيكُونَ",
+                  "words": 2403,
+                  "minutes": 11,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/03-chapter-01.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-1",
+              "number": 1,
+              "order": 3,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1010,
+              "minutes": 5
+            },
+            {
+              "file": "04-chapter-02.md",
+              "id": "04-chapter-02",
+              "i18n": {
+                "en": {
+                  "title": "The Cell as Successor to the Transistor",
+                  "subtitle": "The living heir",
+                  "words": 933,
+                  "minutes": 4,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/04-chapter-02.md"
+                },
+                "ar": {
+                  "title": "الخَلِيَّةُ خَلِيفَةُ التِّرَانْزِسْتُور",
+                  "subtitle": "الوَارِثُ الحَيّ",
+                  "words": 2405,
+                  "minutes": 11,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/04-chapter-02.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-1",
+              "number": 2,
+              "order": 4,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 933,
+              "minutes": 4
+            },
+            {
+              "file": "05-chapter-03.md",
+              "id": "05-chapter-03",
+              "i18n": {
+                "en": {
+                  "title": "The Brain as Successor to the Network",
+                  "subtitle": "The architecture that learns",
+                  "words": 982,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/05-chapter-03.md"
+                },
+                "ar": {
+                  "title": "الدِّمَاغُ خَلِيفَةُ الشَّبَكَة",
+                  "subtitle": "العِمَارَةُ الَّتِي تَتَعَلَّم",
+                  "words": 2546,
+                  "minutes": 12,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/05-chapter-03.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-1",
+              "number": 3,
+              "order": 5,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 982,
+              "minutes": 5
+            },
+            {
+              "file": "06-chapter-04.md",
+              "id": "06-chapter-04",
+              "i18n": {
+                "en": {
+                  "title": "What “Living Cognitive Architecture” Means",
+                  "subtitle": "Defining the field",
+                  "words": 984,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/06-chapter-04.md"
+                },
+                "ar": {
+                  "title": "مَعْنَى «عِمَارَةٍ حَيَّةٍ مُدْرِكَة»",
+                  "subtitle": "تَعْرِيفُ الحَقْل",
+                  "words": 2573,
+                  "minutes": 12,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/06-chapter-04.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-1",
+              "number": 4,
+              "order": 6,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 984,
+              "minutes": 5
+            },
+            {
+              "file": "07-chapter-05.md",
+              "id": "07-chapter-05",
+              "i18n": {
+                "en": {
+                  "title": "The Seven Layers",
+                  "subtitle": "The structure of BCIA",
+                  "words": 1030,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/07-chapter-05.md"
+                },
+                "ar": {
+                  "title": "الطَّبَقَاتُ السَّبْع",
+                  "subtitle": "بِنْيَةُ عِلْمِ BCIA",
+                  "words": 2585,
+                  "minutes": 12,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/07-chapter-05.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-2",
+              "number": 5,
+              "order": 7,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1030,
+              "minutes": 5
+            },
+            {
+              "file": "08-chapter-06.md",
+              "id": "08-chapter-06",
+              "i18n": {
+                "en": {
+                  "title": "BioSemantic Signal Notation (BSN)",
+                  "subtitle": "The scientific language of the cell",
+                  "words": 877,
+                  "minutes": 4,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/08-chapter-06.md"
+                },
+                "ar": {
+                  "title": "لِسَانُ الإِشَارَةِ الحَيَّة (BSN)",
+                  "subtitle": "لُغَةُ الخَلِيَّةِ العِلْمِيَّة",
+                  "words": 2067,
+                  "minutes": 10,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/08-chapter-06.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-2",
+              "number": 6,
+              "order": 8,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 877,
+              "minutes": 4
+            },
+            {
+              "file": "09-chapter-07.md",
+              "id": "09-chapter-07",
+              "i18n": {
+                "en": {
+                  "title": "Living Protocols (LPN)",
+                  "subtitle": "How cells converse",
+                  "words": 878,
+                  "minutes": 4,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/09-chapter-07.md"
+                },
+                "ar": {
+                  "title": "البُرُوتُوكُولاتُ الحَيَّة (LPN)",
+                  "subtitle": "كَيْفَ تَتَحَاوَرُ الخَلَايَا",
+                  "words": 2179,
+                  "minutes": 10,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/09-chapter-07.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-2",
+              "number": 7,
+              "order": 9,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 878,
+              "minutes": 4
+            },
+            {
+              "file": "10-chapter-08.md",
+              "id": "10-chapter-08",
+              "i18n": {
+                "en": {
+                  "title": "Architecture Map Notation (AMN)",
+                  "subtitle": "How we draw a living architecture",
+                  "words": 950,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/10-chapter-08.md"
+                },
+                "ar": {
+                  "title": "خَرِيطَةُ العِمَارَة الحَيَّة (AMN)",
+                  "subtitle": "كَيْفَ نَرْسُم",
+                  "words": 2241,
+                  "minutes": 11,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/10-chapter-08.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-2",
+              "number": 8,
+              "order": 10,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 950,
+              "minutes": 5
+            },
+            {
+              "file": "11-chapter-09.md",
+              "id": "11-chapter-09",
+              "i18n": {
+                "en": {
+                  "title": "Why Arabic",
+                  "subtitle": "The breadth of the tongue and the narrowness of translation",
+                  "words": 1185,
+                  "minutes": 6,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/11-chapter-09.md"
+                },
+                "ar": {
+                  "title": "لِمَ العَرَبِيَّة",
+                  "subtitle": "سَعَةُ اللِّسَانِ وضِيقُ التَّرْجَمَة",
+                  "words": 2915,
+                  "minutes": 14,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/11-chapter-09.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-3",
+              "number": 9,
+              "order": 11,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1185,
+              "minutes": 6
+            },
+            {
+              "file": "12-chapter-10.md",
+              "id": "12-chapter-10",
+              "i18n": {
+                "en": {
+                  "title": "What Cannot Be Translated",
+                  "subtitle": "How Arabic carries what other languages cannot",
+                  "words": 1176,
+                  "minutes": 6,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/12-chapter-10.md"
+                },
+                "ar": {
+                  "title": "مَا لَا يُتَرْجَم",
+                  "subtitle": "كَيْفَ تَحْمِلُ العَرَبِيَّةُ ما لَا تَحْمِلُهُ لُغَاتُ العَالَم",
+                  "words": 2690,
+                  "minutes": 13,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/12-chapter-10.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-3",
+              "number": 10,
+              "order": 12,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1176,
+              "minutes": 6
+            },
+            {
+              "file": "13-chapter-11.md",
+              "id": "13-chapter-11",
+              "i18n": {
+                "en": {
+                  "title": "A World That Thinks in Arabic",
+                  "subtitle": "The civilisational shift",
+                  "words": 1289,
+                  "minutes": 6,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/13-chapter-11.md"
+                },
+                "ar": {
+                  "title": "عَالَمٌ يُدْرِكُ بِالعَرَبِيَّة",
+                  "subtitle": "التَّحَوُّلُ الحَضَارِيّ",
+                  "words": 3218,
+                  "minutes": 15,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/13-chapter-11.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-3",
+              "number": 11,
+              "order": 13,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1289,
+              "minutes": 6
+            },
+            {
+              "file": "14-chapter-12.md",
+              "id": "14-chapter-12",
+              "i18n": {
+                "en": {
+                  "title": "Root of the Eight Series",
+                  "subtitle": "Why this book is the origin",
+                  "words": 1345,
+                  "minutes": 6,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/14-chapter-12.md"
+                },
+                "ar": {
+                  "title": "جِذْرُ السَّلَاسِلِ الثَّمَان",
+                  "subtitle": "لِمَ هَذَا الكِتَابُ هُوَ الأَصْل",
+                  "words": 3055,
+                  "minutes": 15,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/14-chapter-12.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "chapter",
+              "part": "part-3",
+              "number": 12,
+              "order": 14,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1345,
+              "minutes": 6
+            },
+            {
+              "file": "15-conclusion.md",
+              "id": "15-conclusion",
+              "i18n": {
+                "en": {
+                  "title": "Conclusion",
+                  "subtitle": "The author’s testament",
+                  "words": 1122,
+                  "minutes": 5,
+                  "src": "content/en/bcia/book-01-living-cognitive-architecture/15-conclusion.md"
+                },
+                "ar": {
+                  "title": "الخَاتِمَة",
+                  "subtitle": "وَصِيَّةُ المُؤَلِّف",
+                  "words": 2313,
+                  "minutes": 11,
+                  "src": "content/ar/bcia/book-01-living-cognitive-architecture/15-conclusion.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "conclusion",
+              "part": "back",
+              "order": 15,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 1122,
+              "minutes": 5
+            }
+          ],
+          "path": "content/bcia/book-01-living-cognitive-architecture",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 16,
+            "words": 16107,
+            "minutes": 78
+          }
+        }
+      ],
+      "path": "content/bcia",
+      "stats": {
+        "books": 1,
+        "chapters": 16,
+        "words": 16107,
+        "minutes": 78
+      }
+    },
+    {
+      "id": "meta-x",
+      "order": 2,
+      "code": "Meta-X",
+      "slug": "meta-x",
+      "cover": {
+        "gradient": [
+          "#0f766e",
+          "#22d3ee"
+        ],
+        "icon": "solar:book-bookmark-bold-duotone",
+        "pattern": "grid"
+      },
+      "i18n": {
+        "en": {
+          "title": "Meta-X — The Knowledge Ladder",
+          "subtitle": "Ten books from the computer to the ethics of cognitive power",
+          "tagline": "Every layer explained before the layer that stands on it.",
+          "description": "The teaching series. Ten volumes climbing from the computer, programming and mathematics, through systems engineering, artificial intelligence and data, into the language of the cell, biological systems, BCIA engineering, and finally the ethics of cognitive power."
+        },
+        "ar": {
+          "title": "Meta-X — سُلَّمُ المَعْرِفَة",
+          "subtitle": "عَشَرَةُ كُتُبٍ مِنَ الحَاسُوبِ إِلَى أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة",
+          "tagline": "كُلُّ طَبَقَةٍ تُشْرَحُ قَبْلَ الطَّبَقَةِ الَّتِي تَقُومُ عَلَيْهَا.",
+          "description": "السِّلْسِلَةُ التَّعْلِيمِيَّة. عَشَرَةُ مُجَلَّدَاتٍ تَتَدَرَّجُ مِنَ الحَاسُوبِ وَالبَرْمَجَةِ وَالرِّيَاضِيَّاتِ، إِلَى هِنْدَسَةِ الأَنْظِمَةِ وَالذَّكَاءِ الِاصْطِنَاعِيِّ وَالبَيَانَاتِ، ثُمَّ إِلَى لُغَةِ الخَلِيَّةِ وَالأَنْظِمَةِ الحَيَوِيَّةِ وَهِنْدَسَةِ BCIA، وَأَخِيرًا أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة."
+        }
+      },
+      "books": [
+        {
+          "id": "book-04-systems-engineering",
+          "series": "meta-x",
+          "order": 4,
+          "number": 4,
+          "code": "MX-4",
+          "slug": "systems-engineering",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#0f766e",
+              "#22d3ee"
+            ],
+            "icon": "solar:widget-5-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "affiliate",
+            "threshold": 3,
+            "reason": "Invite three readers and this volume opens."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "Systems Engineering",
+              "subtitle": "From the part to the whole",
+              "description": "Teaches the reader to stop seeing things as scattered singulars and to see composed bodies instead — with organs, functions, boundaries, feedback, failure points and points of strength. The passage from the science of components to the jurisprudence of whole construction.",
+              "keywords": [
+                "systems thinking",
+                "feedback",
+                "distributed systems",
+                "observability",
+                "resilience"
+              ]
+            },
+            "ar": {
+              "title": "هِنْدَسَةُ الأَنْظِمَة",
+              "subtitle": "مِنَ الجُزْءِ إِلَى الكُلّ",
+              "description": "يُعَلِّمُ القَارِئَ أَنْ لَا يَرَى الأَشْيَاءَ مُفْرَدَاتٍ مَبْعُوثَة، بَلْ أَجْسَادًا مُرَكَّبَةً، لَهَا أَعْضَاءٌ وَوَظَائِفُ وَحُدُودٌ وَتَغْذِيَةٌ رَاجِعَة.",
+              "keywords": [
+                "تفكير الأنظمة",
+                "التغذية الراجعة",
+                "الأنظمة الموزعة",
+                "المرونة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Four · Systems Engineering",
+                  "subtitle": "From the part to the whole",
+                  "words": 489,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-04-systems-engineering/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ الرَّابِع · هِنْدَسَةُ الأَنْظِمَة",
+                  "subtitle": "مِنَ الجُزْءِ إِلَى الكُلّ",
+                  "words": 1216,
+                  "minutes": 6,
+                  "src": "content/ar/meta-x/book-04-systems-engineering/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 489,
+              "minutes": 2
+            }
+          ],
+          "quiz": "quiz.json",
+          "path": "content/meta-x/book-04-systems-engineering",
+          "hasQuiz": true,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 489,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-05-artificial-intelligence",
+          "series": "meta-x",
+          "order": 5,
+          "number": 5,
+          "code": "MX-5",
+          "slug": "artificial-intelligence",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#4338ca",
+              "#818cf8"
+            ],
+            "icon": "solar:cpu-bolt-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "quiz",
+            "threshold": 70,
+            "dependsOn": "meta-x/book-04-systems-engineering",
+            "reason": "Score 70% or more on the Systems Engineering assessment."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "Artificial Intelligence",
+              "subtitle": "From inference to learning",
+              "description": "Artificial intelligence is not merely a tool that produces answers; it is a question about the nature of understanding itself. From the logic of search to the horizon of large models and embodied intelligence — without blind glorification or convulsive rejection.",
+              "keywords": [
+                "search",
+                "inference",
+                "machine learning",
+                "large models",
+                "embodied intelligence"
+              ]
+            },
+            "ar": {
+              "title": "الذَّكَاءُ الِاصْطِنَاعِيّ",
+              "subtitle": "مِنَ الِاسْتِدْلَالِ إِلَى التَّعَلُّم",
+              "description": "لَيْسَ الذَّكَاءُ الِاصْطِنَاعِيُّ مُجَرَّدَ أَدَاةٍ تُنْتِجُ إِجَابَات، بَلْ هُوَ سُؤَالٌ فِي طَبِيعَةِ الفَهْمِ نَفْسِه.",
+              "keywords": [
+                "البحث",
+                "الاستدلال",
+                "تعلم الآلة",
+                "النماذج الكبيرة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Five · Artificial Intelligence",
+                  "subtitle": "From inference to learning",
+                  "words": 447,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-05-artificial-intelligence/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ الخَامِس · الذَّكَاءُ الِاصْطِنَاعِيّ",
+                  "subtitle": "مِنَ الِاسْتِدْلَالِ إِلَى التَّعَلُّم",
+                  "words": 1182,
+                  "minutes": 6,
+                  "src": "content/ar/meta-x/book-05-artificial-intelligence/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 447,
+              "minutes": 2
+            }
+          ],
+          "path": "content/meta-x/book-05-artificial-intelligence",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 447,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-06-data-and-knowledge",
+          "series": "meta-x",
+          "order": 6,
+          "number": 6,
+          "code": "MX-6",
+          "slug": "data-and-knowledge",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#065f46",
+              "#34d399"
+            ],
+            "icon": "solar:database-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "paid",
+            "price": 9,
+            "compareAt": 15,
+            "reason": "One-time purchase, paid in crypto through Binance Pay."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "Data and Knowledge",
+              "subtitle": "From the raw trace to insight",
+              "description": "Data is not silent matter but a store of traces awaiting someone who understands its language. Knowledge is not an abundance of tables but the good ordering of significance. The bridge from collection to meaning.",
+              "keywords": [
+                "data engineering",
+                "knowledge graphs",
+                "semantics",
+                "privacy",
+                "insight"
+              ]
+            },
+            "ar": {
+              "title": "البَيَانَاتُ وَالمَعْرِفَة",
+              "subtitle": "مِنَ الخَامِ إِلَى البَصِيرَة",
+              "description": "البَيَانَاتُ لَيْسَتْ مَادَّةً صَامِتَة، بَلْ مَخْزُونُ أَثَرٍ يَنْتَظِرُ مَنْ يَفْهَمُ لُغَتَه. وَالمَعْرِفَةُ لَيْسَتْ كَثْرَةَ الجَدَاوِلِ، بَلْ حُسْنَ تَرْتِيبِ الدَّلَالَة.",
+              "keywords": [
+                "هندسة البيانات",
+                "المعرفة",
+                "الدلالة",
+                "الخصوصية"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Six · Data and Knowledge",
+                  "subtitle": "From the raw trace to insight",
+                  "words": 457,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-06-data-and-knowledge/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ السَّادِس · البَيَانَاتُ وَالمَعْرِفَة",
+                  "subtitle": "مِنَ الخَامِ إِلَى البَصِيرَة",
+                  "words": 1182,
+                  "minutes": 6,
+                  "src": "content/ar/meta-x/book-06-data-and-knowledge/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 457,
+              "minutes": 2
+            }
+          ],
+          "path": "content/meta-x/book-06-data-and-knowledge",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 457,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-07-language-of-the-cell",
+          "series": "meta-x",
+          "order": 7,
+          "number": 7,
+          "code": "MX-7",
+          "slug": "language-of-the-cell",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#7c2d12",
+              "#fb923c"
+            ],
+            "icon": "solar:test-tube-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "paid",
+            "price": 12,
+            "compareAt": 19,
+            "reason": "One-time purchase, paid in crypto through Binance Pay."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "The Language of the Cell",
+              "subtitle": "An introduction to molecular biology",
+              "description": "If the computer reads code, the cell reads life. How information is stored in the gene, how it is read, how it is translated, and how it becomes structure, function and moving life in a growing body.",
+              "keywords": [
+                "molecular biology",
+                "DNA",
+                "transcription",
+                "translation",
+                "gene expression"
+              ]
+            },
+            "ar": {
+              "title": "لُغَةُ الخَلِيَّة",
+              "subtitle": "مُقَدِّمَةٌ فِي البِيُولُوجْيَا الجُزَيْئِيَّة",
+              "description": "إِذَا كَانَ الحَاسُوبُ يَقْرَأُ الرَّمْزَ، فَإِنَّ الخَلِيَّةَ تَقْرَأُ الحَيَاة. كَيْفَ تُخَزَّنُ المَعْلُومَةُ فِي الجِين، وَكَيْفَ تُقْرَأُ وَتُتَرْجَم.",
+              "keywords": [
+                "البيولوجيا الجزيئية",
+                "الجين",
+                "النسخ",
+                "الترجمة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Seven · The Language of the Cell",
+                  "subtitle": "An introduction to molecular biology",
+                  "words": 468,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-07-language-of-the-cell/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ السَّابِع · لُغَةُ الخَلِيَّة",
+                  "subtitle": "مُقَدِّمَةٌ فِي البِيُولُوجْيَا الجُزَيْئِيَّة",
+                  "words": 1148,
+                  "minutes": 5,
+                  "src": "content/ar/meta-x/book-07-language-of-the-cell/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 468,
+              "minutes": 2
+            }
+          ],
+          "path": "content/meta-x/book-07-language-of-the-cell",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 468,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-08-biological-systems",
+          "series": "meta-x",
+          "order": 8,
+          "number": 8,
+          "code": "MX-8",
+          "slug": "biological-systems",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#166534",
+              "#4ade80"
+            ],
+            "icon": "solar:leaf-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "bundle",
+            "bundles": [
+              "series-meta-x",
+              "library-pass"
+            ],
+            "price": 14,
+            "reason": "Included in the Meta-X series bundle or the full library pass."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "Biological Systems",
+              "subtitle": "From the gene to the network",
+              "description": "After the biological code comes the question of greater composition: how do genes and molecules become networks, pathways, tissues and interlocking systems? Here the passage from the science of the part to the jurisprudence of the whole of life truly begins.",
+              "keywords": [
+                "systems biology",
+                "networks",
+                "pathways",
+                "modelling",
+                "emergence"
+              ]
+            },
+            "ar": {
+              "title": "الأَنْظِمَةُ الحَيَوِيَّة",
+              "subtitle": "مِنَ الجِينِ إِلَى الشَّبَكَة",
+              "description": "بَعْدَ فَهْمِ الرَّمْزِ الحَيَوِيّ، يَأْتِي سُؤَالُ التَّرْكِيبِ الأَعْظَم: كَيْفَ تَتَحَوَّلُ الجِيناتُ إِلَى شَبَكَاتٍ وَمَسَارَاتٍ وَأَنْسِجَة؟",
+              "keywords": [
+                "بيولوجيا الأنظمة",
+                "الشبكات",
+                "المسارات",
+                "الظهور"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Eight · Biological Systems",
+                  "subtitle": "From the gene to the network",
+                  "words": 443,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-08-biological-systems/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ الثَّامِن · الأَنْظِمَةُ الحَيَوِيَّة",
+                  "subtitle": "مِنَ الجِينِ إِلَى الشَّبَكَة",
+                  "words": 1225,
+                  "minutes": 6,
+                  "src": "content/ar/meta-x/book-08-biological-systems/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 443,
+              "minutes": 2
+            }
+          ],
+          "path": "content/meta-x/book-08-biological-systems",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 443,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-09-bcia-engineering",
+          "series": "meta-x",
+          "order": 9,
+          "number": 9,
+          "code": "MX-9",
+          "slug": "bcia-engineering",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#5b21b6",
+              "#c084fc"
+            ],
+            "icon": "solar:cpu-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "bundle",
+            "bundles": [
+              "series-meta-x",
+              "library-pass"
+            ],
+            "price": 18,
+            "reason": "Included in the Meta-X series bundle or the full library pass."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "BCIA Engineering",
+              "subtitle": "Computation when it reads life and serves it",
+              "description": "The volume that gathers every thread of the series: computer, programming, mathematics, systems, intelligence, data, the language of the cell and biological networks. Here BCIA is not an ornamented slogan but a field with concepts, languages, constraints and an engineering architecture.",
+              "keywords": [
+                "BCIA",
+                "bio-interfaces",
+                "living substrate",
+                "engineering architecture",
+                "governance"
+              ]
+            },
+            "ar": {
+              "title": "هِنْدَسَةُ BCIA",
+              "subtitle": "الحَوْسَبَةُ حِينَ تَقْرَأُ الحَيَاةَ وَتَخْدُمُهَا",
+              "description": "الكِتَابُ الَّذِي يَجْمَعُ خُيُوطَ السِّلْسِلَةِ كُلِّهَا. هُنَا لَا تَكُونُ BCIA شِعَارًا مُجَمَّلًا، بَلْ حَقْلًا مَعْرِفِيًّا لَهُ مَفَاهِيمُهُ وَلُغَاتُهُ وَضَوَابِطُه.",
+              "keywords": [
+                "BCIA",
+                "الواجهات الحيوية",
+                "الركيزة الحية",
+                "الحوكمة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Nine · BCIA Engineering",
+                  "subtitle": "Computation when it reads life and serves it",
+                  "words": 480,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-09-bcia-engineering/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ التَّاسِع · هِنْدَسَةُ BCIA",
+                  "subtitle": "الحَوْسَبَةُ حِينَ تَقْرَأُ الحَيَاةَ وَتَخْدُمُهَا",
+                  "words": 1233,
+                  "minutes": 6,
+                  "src": "content/ar/meta-x/book-09-bcia-engineering/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 480,
+              "minutes": 2
+            }
+          ],
+          "quiz": "quiz.json",
+          "path": "content/meta-x/book-09-bcia-engineering",
+          "hasQuiz": true,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 480,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-10-ethics-of-cognitive-power",
+          "series": "meta-x",
+          "order": 10,
+          "number": 10,
+          "code": "MX-10",
+          "slug": "ethics-of-cognitive-power",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#831843",
+              "#f472b6"
+            ],
+            "icon": "solar:scale-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "quiz",
+            "threshold": 80,
+            "dependsOn": "meta-x/book-09-bcia-engineering",
+            "reason": "The capstone opens only to readers who scored 80% or more on BCIA Engineering."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "The Ethics of Cognitive Power",
+              "subtitle": "The human being in the age of living technology",
+              "description": "The ordering summit of the whole level: a book on limits, responsibility, and what it means for a human being to hold an ever-increasing capacity to read, design and direct. Not an apologetic appendix but a structural part without which the series does not complete.",
+              "keywords": [
+                "ethics",
+                "responsibility",
+                "human dignity",
+                "governance",
+                "limits"
+              ]
+            },
+            "ar": {
+              "title": "أَخْلَاقُ القُوَّةِ المَعْرِفِيَّة",
+              "subtitle": "الإِنْسَانُ فِي عَصْرِ التِّقَانَةِ الحَيَّة",
+              "description": "القِمَّةُ النَّاظِمَةُ لِلْمُسْتَوَى كُلِّه: كِتَابٌ فِي الحُدُودِ وَالمَسْؤُولِيَّةِ وَمَعْنَى أَنْ يَمْلِكَ الإِنْسَانُ قُدْرَةً مُتَزَايِدَةً عَلَى القِرَاءَةِ وَالتَّصْمِيمِ وَالتَّوْجِيه.",
+              "keywords": [
+                "الأخلاق",
+                "المسؤولية",
+                "كرامة الإنسان",
+                "الحوكمة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-overview.md",
+              "id": "00-overview",
+              "i18n": {
+                "en": {
+                  "title": "Book Ten · The Ethics of Cognitive Power",
+                  "subtitle": "The human being in the age of living technology",
+                  "words": 424,
+                  "minutes": 2,
+                  "src": "content/en/meta-x/book-10-ethics-of-cognitive-power/00-overview.md"
+                },
+                "ar": {
+                  "title": "الكِتَابُ العَاشِر · أَخْلَاقُ القُوَّةِ المَعْرِفِيَّة",
+                  "subtitle": "الإِنْسَانُ فِي عَصْرِ التِّقَانَةِ الحَيَّة",
+                  "words": 1059,
+                  "minutes": 5,
+                  "src": "content/ar/meta-x/book-10-ethics-of-cognitive-power/00-overview.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "overview",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 424,
+              "minutes": 2
+            }
+          ],
+          "path": "content/meta-x/book-10-ethics-of-cognitive-power",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 1,
+            "words": 424,
+            "minutes": 2
+          }
+        }
+      ],
+      "path": "content/meta-x",
+      "stats": {
+        "books": 7,
+        "chapters": 7,
+        "words": 3208,
+        "minutes": 14
+      }
+    },
+    {
+      "id": "meta-omega",
+      "order": 3,
+      "code": "Meta-Ω",
+      "slug": "meta-omega",
+      "cover": {
+        "gradient": [
+          "#7c2d12",
+          "#f59e0b"
+        ],
+        "icon": "solar:atom-bold-duotone",
+        "pattern": "waves"
+      },
+      "i18n": {
+        "en": {
+          "title": "Meta-Ω — The Gathering Wisdom",
+          "subtitle": "The critical path through Meta-X",
+          "tagline": "From “how does this science work?” to “what does it mean that it works — and for whose sake?”",
+          "description": "The critical series. It adds no new information to Meta-X; it reviews it, interrogates its premises and purposes, and moves the reader from mechanism to meaning. Three opening volumes cover the philosophy of digital science, of systems and intelligence, and of life and destiny."
+        },
+        "ar": {
+          "title": "Meta-Ω — الحِكْمَةُ الجَامِعَة",
+          "subtitle": "المَسَارُ النَّقْدِيُّ لِسِلْسِلَةِ Meta-X",
+          "tagline": "مِنْ سُؤَالِ «كَيْفَ يَعْمَلُ هَذَا الْعِلْمُ؟» إِلَى سُؤَالِ «مَا مَعْنَى أَنْ يَعْمَلَ؟ وَلِأَجْلِ مَاذَا؟»",
+          "description": "السِّلْسِلَةُ النَّقْدِيَّة. لَا تُضِيفُ مَعْلُومَةً جَدِيدَةً عَلَى Meta-X، بَلْ تُرَاجِعُهَا نَقْدًا، وَتَسْأَلُ عَنْ أُصُولِهَا وَمَقَاصِدِهَا. ثَلَاثَةُ أَجْزَاءٍ افْتِتَاحِيَّةٍ فِي فَلْسَفَةِ العِلْمِ الرَّقْمِيِّ، وَالأَنْظِمَةِ وَالذَّكَاءِ، وَالحَيَاةِ وَالمَصِير."
+        }
+      },
+      "books": [
+        {
+          "id": "book-01-philosophy-of-digital-science",
+          "series": "meta-omega",
+          "order": 1,
+          "number": 1,
+          "code": "MΩ-1",
+          "slug": "philosophy-of-digital-science",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#7c2d12",
+              "#f59e0b"
+            ],
+            "icon": "solar:atom-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "free",
+            "reason": "The opening critical volume is open to everyone."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "The Philosophy of Digital Science",
+              "subtitle": "A critique and deepening of the first three Meta-X books",
+              "description": "Looks philosophically and critically at the computer, programming and mathematics. What is the reality of computation? Is programming thought or industry? And how justified is calling mathematics “the language of truth”?",
+              "keywords": [
+                "philosophy of computation",
+                "critique",
+                "epistemology",
+                "mathematics"
+              ]
+            },
+            "ar": {
+              "title": "فَلْسَفَةُ العِلْمِ الرَّقْمِيِّ",
+              "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الأُولَى",
+              "description": "يَنْظُرُ فِي الحَاسُوبِ وَالبَرْمَجَةِ وَالرِّيَاضِيَّاتِ نَظَرَةً فَلْسَفِيَّةً نَقْدِيَّة: فَمَا حَقِيقَةُ الحِسَاب؟ وَهَلِ البَرْمَجَةُ فِكْرٌ أَمْ صِنَاعَة؟",
+              "keywords": [
+                "فلسفة الحساب",
+                "النقد",
+                "المعرفة",
+                "الرياضيات"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-cover.md",
+              "id": "00-cover",
+              "i18n": {
+                "en": {
+                  "title": "Cover · The Philosophy of Digital Science",
+                  "subtitle": "A critique and deepening of the first three Meta-X books",
+                  "words": 215,
+                  "minutes": 1,
+                  "src": "content/en/meta-omega/book-01-philosophy-of-digital-science/00-cover.md"
+                },
+                "ar": {
+                  "title": "الغِلَاف · فَلْسَفَةُ العِلْمِ الرَّقْمِيِّ",
+                  "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الأُولَى",
+                  "words": 540,
+                  "minutes": 3,
+                  "src": "content/ar/meta-omega/book-01-philosophy-of-digital-science/00-cover.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "cover",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 215,
+              "minutes": 1
+            },
+            {
+              "file": "01-contents.md",
+              "id": "01-contents",
+              "i18n": {
+                "en": {
+                  "title": "Table of Contents",
+                  "subtitle": "Twelve chapters of critical review",
+                  "words": 611,
+                  "minutes": 3,
+                  "src": "content/en/meta-omega/book-01-philosophy-of-digital-science/01-contents.md"
+                },
+                "ar": {
+                  "title": "الفِهْرِس",
+                  "subtitle": "اثْنَا عَشَرَ فَصْلًا مِنَ المُرَاجَعَةِ النَّقْدِيَّة",
+                  "words": 1551,
+                  "minutes": 7,
+                  "src": "content/ar/meta-omega/book-01-philosophy-of-digital-science/01-contents.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "contents",
+              "part": "front",
+              "order": 1,
+              "access": "preview",
+              "updated": "2026-08-07",
+              "words": 611,
+              "minutes": 3
+            }
+          ],
+          "path": "content/meta-omega/book-01-philosophy-of-digital-science",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 2,
+            "words": 826,
+            "minutes": 4
+          }
+        },
+        {
+          "id": "book-02-philosophy-of-systems-and-intelligence",
+          "series": "meta-omega",
+          "order": 2,
+          "number": 2,
+          "code": "MΩ-2",
+          "slug": "philosophy-of-systems-and-intelligence",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#9a3412",
+              "#fbbf24"
+            ],
+            "icon": "solar:graph-up-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "affiliate",
+            "threshold": 5,
+            "reason": "Invite five readers and this volume opens."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "The Philosophy of Systems and Intelligence",
+              "subtitle": "A critique and deepening of the three middle Meta-X books",
+              "description": "Scrutinises the premises of the age of intelligent systems. What is the reality of a system? What separates simulating understanding from possessing it? And what do data do to truth?",
+              "keywords": [
+                "emergence",
+                "feedback",
+                "philosophy of AI",
+                "data and truth"
+              ]
+            },
+            "ar": {
+              "title": "فَلْسَفَةُ الأَنْظِمَةِ وَالذَّكَاء",
+              "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الوُسْطَى",
+              "description": "تَمْحِيصُ مُقَدَّمَاتِ عَصْرِ الأَنْظِمَةِ الذَّكِيَّة: مَا حَقِيقَةُ النِّظَام؟ وَمَا الفَرْقُ بَيْنَ مُحَاكَاةِ الفَهْمِ وَامْتِلَاكِه؟",
+              "keywords": [
+                "الظهور",
+                "التغذية الراجعة",
+                "فلسفة الذكاء",
+                "البيانات والحقيقة"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-cover.md",
+              "id": "00-cover",
+              "i18n": {
+                "en": {
+                  "title": "Cover · The Philosophy of Systems and Intelligence",
+                  "subtitle": "A critique and deepening of the three middle Meta-X books",
+                  "words": 20,
+                  "minutes": 1,
+                  "src": "content/en/meta-omega/book-02-philosophy-of-systems-and-intelligence/00-cover.md"
+                },
+                "ar": {
+                  "title": "الغِلَاف · فَلْسَفَةُ الْأَنْظِمَةِ وَالذَّكَاءِ",
+                  "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الْوُسْطَى",
+                  "words": 503,
+                  "minutes": 2,
+                  "src": "content/ar/meta-omega/book-02-philosophy-of-systems-and-intelligence/00-cover.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "cover",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 20,
+              "minutes": 1
+            },
+            {
+              "file": "01-contents.md",
+              "id": "01-contents",
+              "i18n": {
+                "en": {
+                  "title": "Table of Contents",
+                  "subtitle": "Twelve chapters of critical review",
+                  "words": 20,
+                  "minutes": 1,
+                  "src": "content/en/meta-omega/book-02-philosophy-of-systems-and-intelligence/01-contents.md"
+                },
+                "ar": {
+                  "title": "الفِهْرِس",
+                  "subtitle": "اثْنَا عَشَرَ فَصْلًا مِنَ المُرَاجَعَةِ النَّقْدِيَّة",
+                  "words": 1527,
+                  "minutes": 7,
+                  "src": "content/ar/meta-omega/book-02-philosophy-of-systems-and-intelligence/01-contents.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "contents",
+              "part": "front",
+              "order": 1,
+              "access": "preview",
+              "updated": "2026-08-07",
+              "words": 20,
+              "minutes": 1
+            }
+          ],
+          "path": "content/meta-omega/book-02-philosophy-of-systems-and-intelligence",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 2,
+            "words": 40,
+            "minutes": 2
+          }
+        },
+        {
+          "id": "book-03-philosophy-of-life-and-ethics-of-destiny",
+          "series": "meta-omega",
+          "order": 3,
+          "number": 3,
+          "code": "MΩ-3",
+          "slug": "philosophy-of-life-and-ethics-of-destiny",
+          "status": "preview",
+          "cover": {
+            "gradient": [
+              "#7f1d1d",
+              "#fca5a5"
+            ],
+            "icon": "solar:heart-pulse-bold-duotone",
+            "pattern": "grid"
+          },
+          "access": {
+            "gate": "paid",
+            "price": 19,
+            "compareAt": 29,
+            "reason": "One-time purchase, paid in crypto through Binance Pay."
+          },
+          "meta": {
+            "isbn": null,
+            "edition": "1st",
+            "published": "2026-08",
+            "license": "All rights reserved",
+            "pages": null
+          },
+          "i18n": {
+            "en": {
+              "title": "The Philosophy of Life and the Ethics of Destiny",
+              "subtitle": "A critique and deepening of the last four Meta-X books",
+              "description": "The gravest review: the volumes that touch life itself. Is life an information system, or is the living greater than every theory? Here critique is no longer a theoretical luxury but a necessity of destiny.",
+              "keywords": [
+                "philosophy of life",
+                "reductionism",
+                "bioethics",
+                "destiny",
+                "dignity"
+              ]
+            },
+            "ar": {
+              "title": "فَلْسَفَةُ الحَيَاةِ وَأَخْلَاقِيَّاتُ المَصِير",
+              "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الأَرْبَعَةِ الأُخْرَى",
+              "description": "أَخْطَرُ المُرَاجَعَات: تِلْكَ الَّتِي تُلَامِسُ الحَيَاةَ نَفْسَهَا. هَلِ الحَيَاةُ نِظَامُ مَعْلُومَةٍ أَمْ أَنَّ الحَيَّ أَعْظَمُ مِنْ كُلِّ نَظَرِيَّة؟",
+              "keywords": [
+                "فلسفة الحياة",
+                "الاختزال",
+                "أخلاق الأحياء",
+                "المصير"
+              ]
+            }
+          },
+          "parts": [
+            {
+              "id": "front",
+              "kind": "front-matter",
+              "i18n": {
+                "en": {
+                  "title": "Front matter",
+                  "summary": "Overview, ethical covenant and the chapter map."
+                },
+                "ar": {
+                  "title": "الافْتِتَاحِيَّة",
+                  "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+                }
+              }
+            }
+          ],
+          "chapters": [
+            {
+              "file": "00-cover.md",
+              "id": "00-cover",
+              "i18n": {
+                "en": {
+                  "title": "Cover · The Philosophy of Life and the Ethics of Destiny",
+                  "subtitle": "A critique and deepening of the last four Meta-X books",
+                  "words": 20,
+                  "minutes": 1,
+                  "src": "content/en/meta-omega/book-03-philosophy-of-life-and-ethics-of-destiny/00-cover.md"
+                },
+                "ar": {
+                  "title": "الغِلَاف · فَلْسَفَةُ الْحَيَاةِ وَأَخْلَاقِيَّاتُ الْمَصِيرِ",
+                  "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الْأَرْبَعَةِ الْأُخْرَى",
+                  "words": 582,
+                  "minutes": 3,
+                  "src": "content/ar/meta-omega/book-03-philosophy-of-life-and-ethics-of-destiny/00-cover.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "cover",
+              "part": "front",
+              "order": 0,
+              "access": "free",
+              "updated": "2026-08-07",
+              "words": 20,
+              "minutes": 1
+            },
+            {
+              "file": "01-contents.md",
+              "id": "01-contents",
+              "i18n": {
+                "en": {
+                  "title": "Table of Contents",
+                  "subtitle": "Twelve chapters of critical review",
+                  "words": 20,
+                  "minutes": 1,
+                  "src": "content/en/meta-omega/book-03-philosophy-of-life-and-ethics-of-destiny/01-contents.md"
+                },
+                "ar": {
+                  "title": "الفِهْرِس",
+                  "subtitle": "اثْنَا عَشَرَ فَصْلًا مِنَ المُرَاجَعَةِ النَّقْدِيَّة",
+                  "words": 1559,
+                  "minutes": 7,
+                  "src": "content/ar/meta-omega/book-03-philosophy-of-life-and-ethics-of-destiny/01-contents.md"
+                }
+              },
+              "locales": [
+                "en",
+                "ar"
+              ],
+              "type": "contents",
+              "part": "front",
+              "order": 1,
+              "access": "preview",
+              "updated": "2026-08-07",
+              "words": 20,
+              "minutes": 1
+            }
+          ],
+          "path": "content/meta-omega/book-03-philosophy-of-life-and-ethics-of-destiny",
+          "hasQuiz": false,
+          "localesAvailable": [
+            "en",
+            "ar"
+          ],
+          "stats": {
+            "chapters": 2,
+            "words": 40,
+            "minutes": 2
+          }
+        }
+      ],
+      "path": "content/meta-omega",
+      "stats": {
+        "books": 3,
+        "chapters": 6,
+        "words": 906,
+        "minutes": 8
+      }
+    }
+  ]
+}

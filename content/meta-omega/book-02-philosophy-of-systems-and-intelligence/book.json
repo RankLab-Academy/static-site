@@ -1,0 +1,77 @@
+{
+  "id": "book-02-philosophy-of-systems-and-intelligence",
+  "series": "meta-omega",
+  "order": 2,
+  "number": 2,
+  "code": "MΩ-2",
+  "slug": "philosophy-of-systems-and-intelligence",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#9a3412",
+      "#fbbf24"
+    ],
+    "icon": "solar:graph-up-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "affiliate",
+    "threshold": 5,
+    "reason": "Invite five readers and this volume opens."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "The Philosophy of Systems and Intelligence",
+      "subtitle": "A critique and deepening of the three middle Meta-X books",
+      "description": "Scrutinises the premises of the age of intelligent systems. What is the reality of a system? What separates simulating understanding from possessing it? And what do data do to truth?",
+      "keywords": [
+        "emergence",
+        "feedback",
+        "philosophy of AI",
+        "data and truth"
+      ]
+    },
+    "ar": {
+      "title": "فَلْسَفَةُ الأَنْظِمَةِ وَالذَّكَاء",
+      "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الوُسْطَى",
+      "description": "تَمْحِيصُ مُقَدَّمَاتِ عَصْرِ الأَنْظِمَةِ الذَّكِيَّة: مَا حَقِيقَةُ النِّظَام؟ وَمَا الفَرْقُ بَيْنَ مُحَاكَاةِ الفَهْمِ وَامْتِلَاكِه؟",
+      "keywords": [
+        "الظهور",
+        "التغذية الراجعة",
+        "فلسفة الذكاء",
+        "البيانات والحقيقة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-cover.md"
+    },
+    {
+      "file": "01-contents.md"
+    }
+  ]
+}

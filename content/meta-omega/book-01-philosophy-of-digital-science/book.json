@@ -1,0 +1,76 @@
+{
+  "id": "book-01-philosophy-of-digital-science",
+  "series": "meta-omega",
+  "order": 1,
+  "number": 1,
+  "code": "MΩ-1",
+  "slug": "philosophy-of-digital-science",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#7c2d12",
+      "#f59e0b"
+    ],
+    "icon": "solar:atom-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "free",
+    "reason": "The opening critical volume is open to everyone."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "The Philosophy of Digital Science",
+      "subtitle": "A critique and deepening of the first three Meta-X books",
+      "description": "Looks philosophically and critically at the computer, programming and mathematics. What is the reality of computation? Is programming thought or industry? And how justified is calling mathematics “the language of truth”?",
+      "keywords": [
+        "philosophy of computation",
+        "critique",
+        "epistemology",
+        "mathematics"
+      ]
+    },
+    "ar": {
+      "title": "فَلْسَفَةُ العِلْمِ الرَّقْمِيِّ",
+      "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الثَّلَاثَةِ الأُولَى",
+      "description": "يَنْظُرُ فِي الحَاسُوبِ وَالبَرْمَجَةِ وَالرِّيَاضِيَّاتِ نَظَرَةً فَلْسَفِيَّةً نَقْدِيَّة: فَمَا حَقِيقَةُ الحِسَاب؟ وَهَلِ البَرْمَجَةُ فِكْرٌ أَمْ صِنَاعَة؟",
+      "keywords": [
+        "فلسفة الحساب",
+        "النقد",
+        "المعرفة",
+        "الرياضيات"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-cover.md"
+    },
+    {
+      "file": "01-contents.md"
+    }
+  ]
+}

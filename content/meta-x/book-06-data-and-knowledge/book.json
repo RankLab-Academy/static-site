@@ -1,0 +1,76 @@
+{
+  "id": "book-06-data-and-knowledge",
+  "series": "meta-x",
+  "order": 6,
+  "number": 6,
+  "code": "MX-6",
+  "slug": "data-and-knowledge",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#065f46",
+      "#34d399"
+    ],
+    "icon": "solar:database-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "paid",
+    "price": 9,
+    "compareAt": 15,
+    "reason": "One-time purchase, paid in crypto through Binance Pay."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "Data and Knowledge",
+      "subtitle": "From the raw trace to insight",
+      "description": "Data is not silent matter but a store of traces awaiting someone who understands its language. Knowledge is not an abundance of tables but the good ordering of significance. The bridge from collection to meaning.",
+      "keywords": [
+        "data engineering",
+        "knowledge graphs",
+        "semantics",
+        "privacy",
+        "insight"
+      ]
+    },
+    "ar": {
+      "title": "البَيَانَاتُ وَالمَعْرِفَة",
+      "subtitle": "مِنَ الخَامِ إِلَى البَصِيرَة",
+      "description": "البَيَانَاتُ لَيْسَتْ مَادَّةً صَامِتَة، بَلْ مَخْزُونُ أَثَرٍ يَنْتَظِرُ مَنْ يَفْهَمُ لُغَتَه. وَالمَعْرِفَةُ لَيْسَتْ كَثْرَةَ الجَدَاوِلِ، بَلْ حُسْنَ تَرْتِيبِ الدَّلَالَة.",
+      "keywords": [
+        "هندسة البيانات",
+        "المعرفة",
+        "الدلالة",
+        "الخصوصية"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ]
+}

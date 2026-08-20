@@ -1,0 +1,179 @@
+{
+  "$comment": "House ad inventory. Everything the ads engine renders when config.ads.provider === 'house'. Campaigns are plain data: add a folder of creatives and a row here, no code changes. Every text field is i18n-keyed the same way chapters and books are, so a campaign translates like content does.",
+  "version": "1.0.0",
+  "campaigns": [
+    {
+      "id": "house-library-pass",
+      "kind": "house",
+      "priority": 10,
+      "weight": 40,
+      "enabled": true,
+      "formats": ["leaderboard", "rectangle", "card", "native", "skyscraper"],
+      "zones": ["reader-top", "reader-mid", "reader-bottom", "sidebar", "library-grid"],
+      "targeting": {
+        "$comment": "All targeting keys are optional and AND-ed together. entitled:false means 'only show to readers who have bought nothing' — the whole point of a self-promo campaign.",
+        "entitled": false,
+        "minChaptersRead": 2
+      },
+      "caps": {
+        "perSession": 3,
+        "perDay": 6
+      },
+      "i18n": {
+        "en": {
+          "eyebrow": "Support the library",
+          "headline": "Read everything, forever",
+          "body": "One payment unlocks every series, removes every ad, and keeps the library free for readers who cannot pay.",
+          "cta": "See the library pass",
+          "disclosure": "From the publisher"
+        },
+        "ar": {
+          "eyebrow": "ادْعَمِ المَكْتَبَة",
+          "headline": "اقْرَأْ كُلَّ شَيْءٍ، إلى الأَبَد",
+          "body": "دَفْعَةٌ وَاحِدَةٌ تَفْتَحُ كُلَّ السَّلاسِل، وتُزِيلُ كُلَّ الإعْلَانَات، وتُبْقِي المَكْتَبَةَ مَجَّانِيَّةً لِمَنْ لا يَقْدِر.",
+          "cta": "شَاهِدْ تَذْكِرَةَ المَكْتَبَة",
+          "disclosure": "مِنَ النَّاشِر"
+        }
+      },
+      "action": { "type": "bundles", "target": "library-pass" },
+      "style": { "accent": "#6328FF", "pattern": "grid" }
+    },
+    {
+      "id": "house-invite",
+      "kind": "house",
+      "priority": 20,
+      "weight": 30,
+      "enabled": true,
+      "formats": ["native", "card", "rectangle"],
+      "zones": ["reader-mid", "reader-bottom", "library-grid"],
+      "targeting": {
+        "entitled": false,
+        "minChaptersRead": 1
+      },
+      "caps": { "perSession": 2, "perDay": 4 },
+      "i18n": {
+        "en": {
+          "eyebrow": "No money needed",
+          "headline": "Unlock the next volume by inviting readers",
+          "body": "Share your link. When three people open the library through it, the next book unlocks — permanently, on this device.",
+          "cta": "Get my invite link",
+          "disclosure": "From the publisher"
+        },
+        "ar": {
+          "eyebrow": "بِلَا مَال",
+          "headline": "افْتَحِ المُجَلَّدَ التَّالِيَ بِدَعْوَةِ القُرَّاء",
+          "body": "شَارِكْ رَابِطَك. مَتَى دَخَلَ ثَلاثَةُ أَشْخَاصٍ المَكْتَبَةَ مِنْه، فُتِحَ الكِتَابُ التَّالِي نِهَائِيًّا في هَذا الجِهَاز.",
+          "cta": "أَحْضِرْ رَابِطَ دَعْوَتِي",
+          "disclosure": "مِنَ النَّاشِر"
+        }
+      },
+      "action": { "type": "affiliate" },
+      "style": { "accent": "#00C4FD", "pattern": "rays" }
+    },
+    {
+      "id": "house-assessment",
+      "kind": "house",
+      "priority": 30,
+      "weight": 20,
+      "enabled": true,
+      "formats": ["native", "rectangle"],
+      "zones": ["reader-bottom"],
+      "targeting": {
+        "entitled": false,
+        "minChaptersRead": 4,
+        "$comment": "Only worth showing to someone who has actually read enough to pass."
+      },
+      "caps": { "perSession": 1, "perDay": 3 },
+      "i18n": {
+        "en": {
+          "eyebrow": "Earn your way in",
+          "headline": "Pass the assessment, open the next book",
+          "body": "Ten questions. Score 70% or more and the next volume unlocks with no payment and no invites.",
+          "cta": "Take the assessment",
+          "disclosure": "From the publisher"
+        },
+        "ar": {
+          "eyebrow": "اسْتَحِقَّ دُخُولَك",
+          "headline": "انْجَحْ في الاخْتِبَار، وافْتَحِ الكِتَابَ التَّالِي",
+          "body": "عَشْرُ مَسَائِل. أَحْرِزْ ٧٠٪ أَوْ أَكْثَرَ لِيُفْتَحَ المُجَلَّدُ التَّالِي بِلا دَفْعٍ ولا دَعَوَات.",
+          "cta": "ابْدَأِ الاخْتِبَار",
+          "disclosure": "مِنَ النَّاشِر"
+        }
+      },
+      "action": { "type": "quiz" },
+      "style": { "accent": "#12B76A", "pattern": "dots" }
+    },
+    {
+      "id": "house-series-meta-x",
+      "kind": "house",
+      "priority": 40,
+      "weight": 15,
+      "enabled": true,
+      "formats": ["card", "skyscraper", "rectangle"],
+      "zones": ["library-grid", "sidebar"],
+      "targeting": { "entitled": false },
+      "caps": { "perSession": 2, "perDay": 5 },
+      "i18n": {
+        "en": {
+          "eyebrow": "Series bundle",
+          "headline": "Meta-X — all ten volumes",
+          "body": "From systems and intelligence to the ethics of cognitive power. Save 38% on the complete series.",
+          "cta": "See the bundle",
+          "disclosure": "From the publisher"
+        },
+        "ar": {
+          "eyebrow": "حُزْمَةُ سِلْسِلَة",
+          "headline": "مِيتَا-إكس — المُجَلَّدَاتُ العَشَرَة",
+          "body": "مِنَ الأَنْظِمَةِ والذَّكَاءِ إلى أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة. وَفِّرْ ٣٨٪ عَلَى السِّلْسِلَةِ الكَامِلَة.",
+          "cta": "شَاهِدِ الحُزْمَة",
+          "disclosure": "مِنَ النَّاشِر"
+        }
+      },
+      "action": { "type": "bundles", "target": "series-meta-x" },
+      "style": { "accent": "#F79009", "pattern": "waves" }
+    },
+    {
+      "id": "house-offline",
+      "kind": "house",
+      "priority": 50,
+      "weight": 10,
+      "enabled": true,
+      "formats": ["native", "leaderboard"],
+      "zones": ["reader-top", "reader-mid"],
+      "targeting": { "minChaptersRead": 3 },
+      "caps": { "perSession": 1, "perDay": 2 },
+      "i18n": {
+        "en": {
+          "eyebrow": "Did you know",
+          "headline": "This library reads offline",
+          "body": "Chapters you open are cached on your device. Your progress, notes and unlocks never leave it.",
+          "cta": "How it works",
+          "disclosure": "From the publisher"
+        },
+        "ar": {
+          "eyebrow": "هَلْ تَعْلَم",
+          "headline": "هَذِهِ المَكْتَبَةُ تُقْرَأُ دُونَ إِنْتَرْنِت",
+          "body": "الفُصُولُ الَّتِي تَفْتَحُهَا تُخَزَّنُ في جِهَازِك. وتَقَدُّمُكَ ومُلَاحَظَاتُكَ وأَقْفَالُكَ المَفْتُوحَةُ لا تُغَادِرُه.",
+          "cta": "كَيْفَ يَعْمَل",
+          "disclosure": "مِنَ النَّاشِر"
+        }
+      },
+      "action": { "type": "url", "target": "index.html#about" },
+      "style": { "accent": "#7A5AF8", "pattern": "grid" }
+    }
+  ],
+  "fallback": {
+    "$comment": "Rendered when every campaign is capped, filtered out or disabled — an empty reserved box is worse UX than an honest note, and it keeps the layout from jumping.",
+    "id": "house-fallback",
+    "i18n": {
+      "en": {
+        "headline": "Ad-free right now",
+        "body": "Nothing to show you here. Enjoy the quiet."
+      },
+      "ar": {
+        "headline": "بِلَا إعْلَانَاتٍ الآن",
+        "body": "لا شَيْءَ لِنَعْرِضَه هُنا. اسْتَمْتِعْ بِالهُدُوء."
+      }
+    }
+  }
+}

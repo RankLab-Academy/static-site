@@ -1,0 +1,76 @@
+{
+  "id": "book-04-systems-engineering",
+  "series": "meta-x",
+  "order": 4,
+  "number": 4,
+  "code": "MX-4",
+  "slug": "systems-engineering",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#0f766e",
+      "#22d3ee"
+    ],
+    "icon": "solar:widget-5-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "affiliate",
+    "threshold": 3,
+    "reason": "Invite three readers and this volume opens."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "Systems Engineering",
+      "subtitle": "From the part to the whole",
+      "description": "Teaches the reader to stop seeing things as scattered singulars and to see composed bodies instead — with organs, functions, boundaries, feedback, failure points and points of strength. The passage from the science of components to the jurisprudence of whole construction.",
+      "keywords": [
+        "systems thinking",
+        "feedback",
+        "distributed systems",
+        "observability",
+        "resilience"
+      ]
+    },
+    "ar": {
+      "title": "هِنْدَسَةُ الأَنْظِمَة",
+      "subtitle": "مِنَ الجُزْءِ إِلَى الكُلّ",
+      "description": "يُعَلِّمُ القَارِئَ أَنْ لَا يَرَى الأَشْيَاءَ مُفْرَدَاتٍ مَبْعُوثَة، بَلْ أَجْسَادًا مُرَكَّبَةً، لَهَا أَعْضَاءٌ وَوَظَائِفُ وَحُدُودٌ وَتَغْذِيَةٌ رَاجِعَة.",
+      "keywords": [
+        "تفكير الأنظمة",
+        "التغذية الراجعة",
+        "الأنظمة الموزعة",
+        "المرونة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ],
+  "quiz": "quiz.json"
+}

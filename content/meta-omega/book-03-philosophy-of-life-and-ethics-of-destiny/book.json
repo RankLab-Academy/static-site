@@ -1,0 +1,79 @@
+{
+  "id": "book-03-philosophy-of-life-and-ethics-of-destiny",
+  "series": "meta-omega",
+  "order": 3,
+  "number": 3,
+  "code": "MΩ-3",
+  "slug": "philosophy-of-life-and-ethics-of-destiny",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#7f1d1d",
+      "#fca5a5"
+    ],
+    "icon": "solar:heart-pulse-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "paid",
+    "price": 19,
+    "compareAt": 29,
+    "reason": "One-time purchase, paid in crypto through Binance Pay."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "The Philosophy of Life and the Ethics of Destiny",
+      "subtitle": "A critique and deepening of the last four Meta-X books",
+      "description": "The gravest review: the volumes that touch life itself. Is life an information system, or is the living greater than every theory? Here critique is no longer a theoretical luxury but a necessity of destiny.",
+      "keywords": [
+        "philosophy of life",
+        "reductionism",
+        "bioethics",
+        "destiny",
+        "dignity"
+      ]
+    },
+    "ar": {
+      "title": "فَلْسَفَةُ الحَيَاةِ وَأَخْلَاقِيَّاتُ المَصِير",
+      "subtitle": "نَقْدٌ وَتَعْمِيقٌ لِكُتُبِ Meta-X الأَرْبَعَةِ الأُخْرَى",
+      "description": "أَخْطَرُ المُرَاجَعَات: تِلْكَ الَّتِي تُلَامِسُ الحَيَاةَ نَفْسَهَا. هَلِ الحَيَاةُ نِظَامُ مَعْلُومَةٍ أَمْ أَنَّ الحَيَّ أَعْظَمُ مِنْ كُلِّ نَظَرِيَّة؟",
+      "keywords": [
+        "فلسفة الحياة",
+        "الاختزال",
+        "أخلاق الأحياء",
+        "المصير"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-cover.md"
+    },
+    {
+      "file": "01-contents.md"
+    }
+  ]
+}

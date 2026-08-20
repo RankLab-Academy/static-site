@@ -1,0 +1,76 @@
+{
+  "id": "book-10-ethics-of-cognitive-power",
+  "series": "meta-x",
+  "order": 10,
+  "number": 10,
+  "code": "MX-10",
+  "slug": "ethics-of-cognitive-power",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#831843",
+      "#f472b6"
+    ],
+    "icon": "solar:scale-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "quiz",
+    "threshold": 80,
+    "dependsOn": "meta-x/book-09-bcia-engineering",
+    "reason": "The capstone opens only to readers who scored 80% or more on BCIA Engineering."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "The Ethics of Cognitive Power",
+      "subtitle": "The human being in the age of living technology",
+      "description": "The ordering summit of the whole level: a book on limits, responsibility, and what it means for a human being to hold an ever-increasing capacity to read, design and direct. Not an apologetic appendix but a structural part without which the series does not complete.",
+      "keywords": [
+        "ethics",
+        "responsibility",
+        "human dignity",
+        "governance",
+        "limits"
+      ]
+    },
+    "ar": {
+      "title": "أَخْلَاقُ القُوَّةِ المَعْرِفِيَّة",
+      "subtitle": "الإِنْسَانُ فِي عَصْرِ التِّقَانَةِ الحَيَّة",
+      "description": "القِمَّةُ النَّاظِمَةُ لِلْمُسْتَوَى كُلِّه: كِتَابٌ فِي الحُدُودِ وَالمَسْؤُولِيَّةِ وَمَعْنَى أَنْ يَمْلِكَ الإِنْسَانُ قُدْرَةً مُتَزَايِدَةً عَلَى القِرَاءَةِ وَالتَّصْمِيمِ وَالتَّوْجِيه.",
+      "keywords": [
+        "الأخلاق",
+        "المسؤولية",
+        "كرامة الإنسان",
+        "الحوكمة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ]
+}
