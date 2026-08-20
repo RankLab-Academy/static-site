@@ -1,0 +1,406 @@
+{
+  "$schema": "./schema/config.schema.json",
+  "version": "3.0.0",
+  "generated": "2026-08-19T18:48:35.167Z",
+  "site": {
+    "id": "w5d-library",
+    "name": "W5D Library",
+    "tagline": "A living library of founding treatises",
+    "description": "Read long-form book series on post-transistor science, systems, intelligence and the ethics of cognitive power. Local-first, offline-capable, ad-supported and progressively unlocked.",
+    "publisher": "HumanIT · 2030B",
+    "author": "Maher",
+    "url": "",
+    "logoText": "W5",
+    "themeColor": "#6328FF",
+    "accentColor": "#00C4FD"
+  },
+  "i18n": {
+    "defaultLocale": "en",
+    "locales": [
+      {
+        "code": "en",
+        "name": "English",
+        "nativeName": "English",
+        "dir": "ltr",
+        "flag": "🇬🇧",
+        "enabled": true
+      },
+      {
+        "code": "ar",
+        "name": "Arabic",
+        "nativeName": "العربية",
+        "dir": "rtl",
+        "flag": "🇸🇦",
+        "enabled": true
+      }
+    ],
+    "fallbackChain": [
+      "en",
+      "ar"
+    ]
+  },
+  "content": {
+    "root": "content",
+    "manifest": "content/manifest.json",
+    "seriesFile": "series.json",
+    "bookFile": "book.json",
+    "quizFile": "quiz.json",
+    "discovery": {
+      "mode": "manifest",
+      "comment": "manifest = read content/manifest.json (fast, offline-safe). probe = walk series.json → book.json → chapter files at runtime. autoindex = parse an Apache/nginx directory index. The loader falls back manifest → probe → autoindex."
+    }
+  },
+  "reader": {
+    "defaultFontScale": 1,
+    "fontScaleRange": [
+      0.85,
+      1.6
+    ],
+    "themes": [
+      "light",
+      "dark",
+      "sepia",
+      "night"
+    ],
+    "measures": [
+      "narrow",
+      "normal",
+      "wide"
+    ],
+    "features": {
+      "toc": true,
+      "search": true,
+      "bookmarks": true,
+      "notes": true,
+      "highlights": true,
+      "progress": true,
+      "readingTime": true,
+      "keyboardShortcuts": true,
+      "offlineCache": true,
+      "textToSpeech": true,
+      "printExport": true
+    }
+  },
+  "monetization": {
+    "currency": "USD",
+    "gates": {
+      "free": {
+        "label": "Free",
+        "description": "Open to everyone. No account, no payment.",
+        "icon": "lucide:unlock"
+      },
+      "affiliate": {
+        "label": "Invite to unlock",
+        "description": "Share your referral link. When enough people join through it, the book unlocks.",
+        "icon": "lucide:users",
+        "referralParam": "ref",
+        "defaultThreshold": 3
+      },
+      "quiz": {
+        "label": "Pass the assessment",
+        "description": "Score at or above the threshold on the previous book's assessment to unlock.",
+        "icon": "lucide:graduation-cap",
+        "defaultThreshold": 70,
+        "attemptsAllowed": 3,
+        "cooldownHours": 6
+      },
+      "paid": {
+        "label": "Purchase",
+        "description": "One-time purchase, paid in crypto through Binance Pay.",
+        "icon": "lucide:credit-card"
+      },
+      "bundle": {
+        "label": "Bundle",
+        "description": "Included in a series bundle or full-library pass.",
+        "icon": "lucide:package"
+      }
+    },
+    "previewPolicy": {
+      "freeChapters": 1,
+      "freeParagraphs": 12,
+      "blurTail": true,
+      "showFullTocAlways": true
+    },
+    "payment": {
+      "provider": "binance-pay",
+      "binancePay": {
+        "enabled": true,
+        "mode": "demo",
+        "comment": "mode=demo simulates the whole order lifecycle entirely in the browser so the UX can be built and tested with no keys. mode=live posts to `endpoint` — a small server or Worker that holds the Binance Pay merchant certificate (API key/secret MUST NEVER live in this static bundle).",
+        "endpoint": "/api/payments/binance",
+        "createOrderPath": "/create-order",
+        "queryOrderPath": "/query-order",
+        "webhookPath": "/webhook",
+        "returnUrl": "read.html",
+        "cancelUrl": "index.html",
+        "currency": "USDT",
+        "supportedCurrencies": [
+          "USDT",
+          "BUSD",
+          "BNB",
+          "BTC",
+          "ETH"
+        ],
+        "expireMinutes": 30,
+        "pollIntervalMs": 4000,
+        "pollTimeoutMs": 900000
+      }
+    },
+    "bundles": [
+      {
+        "id": "series-bcia",
+        "kind": "series",
+        "target": "bcia",
+        "title": "BCIA — complete series",
+        "price": 24,
+        "compareAt": 39,
+        "grants": [
+          "series:bcia"
+        ]
+      },
+      {
+        "id": "series-meta-x",
+        "kind": "series",
+        "target": "meta-x",
+        "title": "Meta-X — complete series",
+        "price": 49,
+        "compareAt": 79,
+        "grants": [
+          "series:meta-x"
+        ]
+      },
+      {
+        "id": "library-pass",
+        "kind": "library",
+        "target": "*",
+        "title": "Full library pass",
+        "price": 99,
+        "compareAt": 169,
+        "grants": [
+          "library:*"
+        ],
+        "featured": true
+      }
+    ]
+  },
+  "ads": {
+    "enabled": true,
+    "provider": "house",
+    "comment": "provider: house | adsense | custom. `house` renders the campaigns in content/ads.json with full frequency-capping, viewability tracking and rotation. adsense emits real <ins> units when adsense.client is set.",
+    "consent": {
+      "required": true,
+      "mode": "soft",
+      "storageKey": "w5d.consent",
+      "expireDays": 180,
+      "personalisedByDefault": false
+    },
+    "adsense": {
+      "client": "",
+      "slots": {
+        "reader-top": "",
+        "reader-mid": "",
+        "reader-bottom": "",
+        "sidebar": "",
+        "library-grid": ""
+      },
+      "testMode": true
+    },
+    "policy": {
+      "hideForEntitled": true,
+      "hideOnPaidBooks": false,
+      "maxPerPage": 3,
+      "minWordsBetweenInline": 420,
+      "minScrollDepthForMid": 0.25,
+      "sessionFrequencyCapPerZone": 6,
+      "dailyFrequencyCapPerCampaign": 8,
+      "rotateEveryMs": 45000,
+      "lazyLoadRootMargin": "320px",
+      "viewabilityThreshold": 0.5,
+      "viewabilityDwellMs": 1000,
+      "respectReduceMotion": true,
+      "labelText": "Sponsored",
+      "allowCloseAfterMs": 8000
+    },
+    "zones": [
+      {
+        "id": "reader-top",
+        "placement": "reader",
+        "position": "before-article",
+        "format": "leaderboard",
+        "sizes": [
+          [
+            970,
+            90
+          ],
+          [
+            728,
+            90
+          ],
+          [
+            320,
+            100
+          ]
+        ],
+        "priority": 10,
+        "enabled": true
+      },
+      {
+        "id": "reader-mid",
+        "placement": "reader",
+        "position": "in-article",
+        "format": "native",
+        "sizes": [
+          [
+            600,
+            250
+          ],
+          [
+            320,
+            250
+          ]
+        ],
+        "priority": 20,
+        "enabled": true,
+        "inline": {
+          "everyNParagraphs": 14,
+          "maxInsertions": 2
+        }
+      },
+      {
+        "id": "reader-bottom",
+        "placement": "reader",
+        "position": "after-article",
+        "format": "rectangle",
+        "sizes": [
+          [
+            728,
+            280
+          ],
+          [
+            320,
+            250
+          ]
+        ],
+        "priority": 30,
+        "enabled": true
+      },
+      {
+        "id": "sidebar",
+        "placement": "reader",
+        "position": "sidebar-foot",
+        "format": "skyscraper",
+        "sizes": [
+          [
+            300,
+            250
+          ],
+          [
+            300,
+            600
+          ]
+        ],
+        "priority": 40,
+        "enabled": true
+      },
+      {
+        "id": "library-grid",
+        "placement": "library",
+        "position": "in-grid",
+        "format": "card",
+        "sizes": [
+          [
+            360,
+            320
+          ]
+        ],
+        "priority": 50,
+        "enabled": true,
+        "inline": {
+          "everyNCards": 6,
+          "maxInsertions": 2
+        }
+      },
+      {
+        "id": "interstitial",
+        "placement": "reader",
+        "position": "chapter-transition",
+        "format": "interstitial",
+        "sizes": [
+          [
+            640,
+            480
+          ]
+        ],
+        "priority": 60,
+        "enabled": false
+      }
+    ]
+  },
+  "affiliate": {
+    "enabled": true,
+    "cookieDays": 90,
+    "selfCodeLength": 7,
+    "shareChannels": [
+      "copy",
+      "x",
+      "whatsapp",
+      "telegram",
+      "linkedin",
+      "email",
+      "qr"
+    ],
+    "rewards": [
+      {
+        "referrals": 1,
+        "grants": [],
+        "label": "First invite accepted",
+        "badge": "seedling"
+      },
+      {
+        "referrals": 3,
+        "grants": [
+          "book:meta-x/book-04-systems-engineering"
+        ],
+        "label": "Systems Engineering unlocked",
+        "badge": "sprout"
+      },
+      {
+        "referrals": 8,
+        "grants": [
+          "series:meta-x"
+        ],
+        "label": "Meta-X series unlocked",
+        "badge": "tree"
+      },
+      {
+        "referrals": 20,
+        "grants": [
+          "library:*"
+        ],
+        "label": "Full library pass",
+        "badge": "forest"
+      }
+    ]
+  },
+  "quiz": {
+    "questionsPerAttempt": 10,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "showExplanations": "after-submit",
+    "passMarkDefault": 70,
+    "certificate": true
+  },
+  "storage": {
+    "dbName": "w5d-library",
+    "dbVersion": 1,
+    "themeKey": "w5d.theme",
+    "localeKey": "w5d.locale",
+    "comment": "All learner state lives in IndexedDB on the device. Swap js/core/db.js for a remote adapter to move to a server DB without touching any other file."
+  },
+  "seo": {
+    "twitter": "",
+    "ogImage": "",
+    "sitemap": true,
+    "jsonLd": true
+  }
+}

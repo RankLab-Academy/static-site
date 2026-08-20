@@ -1,0 +1,76 @@
+{
+  "id": "book-05-artificial-intelligence",
+  "series": "meta-x",
+  "order": 5,
+  "number": 5,
+  "code": "MX-5",
+  "slug": "artificial-intelligence",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#4338ca",
+      "#818cf8"
+    ],
+    "icon": "solar:cpu-bolt-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "quiz",
+    "threshold": 70,
+    "dependsOn": "meta-x/book-04-systems-engineering",
+    "reason": "Score 70% or more on the Systems Engineering assessment."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "Artificial Intelligence",
+      "subtitle": "From inference to learning",
+      "description": "Artificial intelligence is not merely a tool that produces answers; it is a question about the nature of understanding itself. From the logic of search to the horizon of large models and embodied intelligence — without blind glorification or convulsive rejection.",
+      "keywords": [
+        "search",
+        "inference",
+        "machine learning",
+        "large models",
+        "embodied intelligence"
+      ]
+    },
+    "ar": {
+      "title": "الذَّكَاءُ الِاصْطِنَاعِيّ",
+      "subtitle": "مِنَ الِاسْتِدْلَالِ إِلَى التَّعَلُّم",
+      "description": "لَيْسَ الذَّكَاءُ الِاصْطِنَاعِيُّ مُجَرَّدَ أَدَاةٍ تُنْتِجُ إِجَابَات، بَلْ هُوَ سُؤَالٌ فِي طَبِيعَةِ الفَهْمِ نَفْسِه.",
+      "keywords": [
+        "البحث",
+        "الاستدلال",
+        "تعلم الآلة",
+        "النماذج الكبيرة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ]
+}

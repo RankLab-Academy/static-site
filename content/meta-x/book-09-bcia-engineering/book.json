@@ -1,0 +1,80 @@
+{
+  "id": "book-09-bcia-engineering",
+  "series": "meta-x",
+  "order": 9,
+  "number": 9,
+  "code": "MX-9",
+  "slug": "bcia-engineering",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#5b21b6",
+      "#c084fc"
+    ],
+    "icon": "solar:cpu-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "bundle",
+    "bundles": [
+      "series-meta-x",
+      "library-pass"
+    ],
+    "price": 18,
+    "reason": "Included in the Meta-X series bundle or the full library pass."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "BCIA Engineering",
+      "subtitle": "Computation when it reads life and serves it",
+      "description": "The volume that gathers every thread of the series: computer, programming, mathematics, systems, intelligence, data, the language of the cell and biological networks. Here BCIA is not an ornamented slogan but a field with concepts, languages, constraints and an engineering architecture.",
+      "keywords": [
+        "BCIA",
+        "bio-interfaces",
+        "living substrate",
+        "engineering architecture",
+        "governance"
+      ]
+    },
+    "ar": {
+      "title": "هِنْدَسَةُ BCIA",
+      "subtitle": "الحَوْسَبَةُ حِينَ تَقْرَأُ الحَيَاةَ وَتَخْدُمُهَا",
+      "description": "الكِتَابُ الَّذِي يَجْمَعُ خُيُوطَ السِّلْسِلَةِ كُلِّهَا. هُنَا لَا تَكُونُ BCIA شِعَارًا مُجَمَّلًا، بَلْ حَقْلًا مَعْرِفِيًّا لَهُ مَفَاهِيمُهُ وَلُغَاتُهُ وَضَوَابِطُه.",
+      "keywords": [
+        "BCIA",
+        "الواجهات الحيوية",
+        "الركيزة الحية",
+        "الحوكمة"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ],
+  "quiz": "quiz.json"
+}

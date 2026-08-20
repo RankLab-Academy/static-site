@@ -1,0 +1,24 @@
+{
+  "id": "bcia",
+  "order": 1,
+  "code": "BCIA",
+  "slug": "bcia",
+  "cover": { "gradient": ["#6328FF", "#00C4FD"], "icon": "solar:dna-bold-duotone", "pattern": "cells" },
+  "i18n": {
+    "en": {
+      "title": "Living Cognitive Information Architecture",
+      "subtitle": "The Arabic origin of post-transistor science",
+      "tagline": "A science founded not on metal, but on life.",
+      "description": "The root series. It argues that computing has reached a methodological ceiling, that the living cell is the natural heir of the transistor, and that the brain is the heir of the network — then names, defines and structures the field that follows."
+    },
+    "ar": {
+      "title": "عِمَارَةُ المَعْلُومَاتِ الحَيَّةِ المُدْرِكَة",
+      "subtitle": "الأَصْلُ العَرَبِيُّ لِعِلْمِ ما بَعْدَ التِّرَانْزِسْتُور",
+      "tagline": "عِلْمٌ جَدِيدٌ لا يَقُومُ عَلَى المَعْدِنِ، بَلْ عَلَى الحَيَاة.",
+      "description": "السِّلْسِلَةُ الجِذْر. تُبَرْهِنُ أَنَّ عِلْمَ الحَاسُوبِ بَلَغَ سَقْفًا مَنْهَجِيًّا، وأَنَّ الخَلِيَّةَ الحَيَّةَ هِيَ الوَارِثُ الطَّبِيعِيُّ لِلتِّرَانْزِسْتُور، وأَنَّ الدِّمَاغَ يَخْلُفُ الشَّبَكَة."
+    }
+  },
+  "books": [
+    "book-01-living-cognitive-architecture"
+  ]
+}

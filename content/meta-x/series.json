@@ -1,0 +1,30 @@
+{
+  "id": "meta-x",
+  "order": 2,
+  "code": "Meta-X",
+  "slug": "meta-x",
+  "cover": { "gradient": ["#0f766e", "#22d3ee"], "icon": "solar:book-bookmark-bold-duotone", "pattern": "grid" },
+  "i18n": {
+    "en": {
+      "title": "Meta-X — The Knowledge Ladder",
+      "subtitle": "Ten books from the computer to the ethics of cognitive power",
+      "tagline": "Every layer explained before the layer that stands on it.",
+      "description": "The teaching series. Ten volumes climbing from the computer, programming and mathematics, through systems engineering, artificial intelligence and data, into the language of the cell, biological systems, BCIA engineering, and finally the ethics of cognitive power."
+    },
+    "ar": {
+      "title": "Meta-X — سُلَّمُ المَعْرِفَة",
+      "subtitle": "عَشَرَةُ كُتُبٍ مِنَ الحَاسُوبِ إِلَى أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة",
+      "tagline": "كُلُّ طَبَقَةٍ تُشْرَحُ قَبْلَ الطَّبَقَةِ الَّتِي تَقُومُ عَلَيْهَا.",
+      "description": "السِّلْسِلَةُ التَّعْلِيمِيَّة. عَشَرَةُ مُجَلَّدَاتٍ تَتَدَرَّجُ مِنَ الحَاسُوبِ وَالبَرْمَجَةِ وَالرِّيَاضِيَّاتِ، إِلَى هِنْدَسَةِ الأَنْظِمَةِ وَالذَّكَاءِ الِاصْطِنَاعِيِّ وَالبَيَانَاتِ، ثُمَّ إِلَى لُغَةِ الخَلِيَّةِ وَالأَنْظِمَةِ الحَيَوِيَّةِ وَهِنْدَسَةِ BCIA، وَأَخِيرًا أَخْلَاقِ القُوَّةِ المَعْرِفِيَّة."
+    }
+  },
+  "books": [
+    "book-04-systems-engineering",
+    "book-05-artificial-intelligence",
+    "book-06-data-and-knowledge",
+    "book-07-language-of-the-cell",
+    "book-08-biological-systems",
+    "book-09-bcia-engineering",
+    "book-10-ethics-of-cognitive-power"
+  ]
+}

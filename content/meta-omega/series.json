@@ -1,0 +1,26 @@
+{
+  "id": "meta-omega",
+  "order": 3,
+  "code": "Meta-Ω",
+  "slug": "meta-omega",
+  "cover": { "gradient": ["#7c2d12", "#f59e0b"], "icon": "solar:atom-bold-duotone", "pattern": "waves" },
+  "i18n": {
+    "en": {
+      "title": "Meta-Ω — The Gathering Wisdom",
+      "subtitle": "The critical path through Meta-X",
+      "tagline": "From “how does this science work?” to “what does it mean that it works — and for whose sake?”",
+      "description": "The critical series. It adds no new information to Meta-X; it reviews it, interrogates its premises and purposes, and moves the reader from mechanism to meaning. Three opening volumes cover the philosophy of digital science, of systems and intelligence, and of life and destiny."
+    },
+    "ar": {
+      "title": "Meta-Ω — الحِكْمَةُ الجَامِعَة",
+      "subtitle": "المَسَارُ النَّقْدِيُّ لِسِلْسِلَةِ Meta-X",
+      "tagline": "مِنْ سُؤَالِ «كَيْفَ يَعْمَلُ هَذَا الْعِلْمُ؟» إِلَى سُؤَالِ «مَا مَعْنَى أَنْ يَعْمَلَ؟ وَلِأَجْلِ مَاذَا؟»",
+      "description": "السِّلْسِلَةُ النَّقْدِيَّة. لَا تُضِيفُ مَعْلُومَةً جَدِيدَةً عَلَى Meta-X، بَلْ تُرَاجِعُهَا نَقْدًا، وَتَسْأَلُ عَنْ أُصُولِهَا وَمَقَاصِدِهَا. ثَلَاثَةُ أَجْزَاءٍ افْتِتَاحِيَّةٍ فِي فَلْسَفَةِ العِلْمِ الرَّقْمِيِّ، وَالأَنْظِمَةِ وَالذَّكَاءِ، وَالحَيَاةِ وَالمَصِير."
+    }
+  },
+  "books": [
+    "book-01-philosophy-of-digital-science",
+    "book-02-philosophy-of-systems-and-intelligence",
+    "book-03-philosophy-of-life-and-ethics-of-destiny"
+  ]
+}

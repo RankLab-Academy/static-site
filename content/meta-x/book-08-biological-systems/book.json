@@ -1,0 +1,79 @@
+{
+  "id": "book-08-biological-systems",
+  "series": "meta-x",
+  "order": 8,
+  "number": 8,
+  "code": "MX-8",
+  "slug": "biological-systems",
+  "status": "preview",
+  "cover": {
+    "gradient": [
+      "#166534",
+      "#4ade80"
+    ],
+    "icon": "solar:leaf-bold-duotone",
+    "pattern": "grid"
+  },
+  "access": {
+    "gate": "bundle",
+    "bundles": [
+      "series-meta-x",
+      "library-pass"
+    ],
+    "price": 14,
+    "reason": "Included in the Meta-X series bundle or the full library pass."
+  },
+  "meta": {
+    "isbn": null,
+    "edition": "1st",
+    "published": "2026-08",
+    "license": "All rights reserved",
+    "pages": null
+  },
+  "i18n": {
+    "en": {
+      "title": "Biological Systems",
+      "subtitle": "From the gene to the network",
+      "description": "After the biological code comes the question of greater composition: how do genes and molecules become networks, pathways, tissues and interlocking systems? Here the passage from the science of the part to the jurisprudence of the whole of life truly begins.",
+      "keywords": [
+        "systems biology",
+        "networks",
+        "pathways",
+        "modelling",
+        "emergence"
+      ]
+    },
+    "ar": {
+      "title": "الأَنْظِمَةُ الحَيَوِيَّة",
+      "subtitle": "مِنَ الجِينِ إِلَى الشَّبَكَة",
+      "description": "بَعْدَ فَهْمِ الرَّمْزِ الحَيَوِيّ، يَأْتِي سُؤَالُ التَّرْكِيبِ الأَعْظَم: كَيْفَ تَتَحَوَّلُ الجِيناتُ إِلَى شَبَكَاتٍ وَمَسَارَاتٍ وَأَنْسِجَة؟",
+      "keywords": [
+        "بيولوجيا الأنظمة",
+        "الشبكات",
+        "المسارات",
+        "الظهور"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "front",
+      "kind": "front-matter",
+      "i18n": {
+        "en": {
+          "title": "Front matter",
+          "summary": "Overview, ethical covenant and the chapter map."
+        },
+        "ar": {
+          "title": "الافْتِتَاحِيَّة",
+          "summary": "التَّعْرِيف، وَالعَهْدُ الأَخْلَاقِيّ، وَخَارِطَةُ الفُصُول."
+        }
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "file": "00-overview.md"
+    }
+  ]
+}
